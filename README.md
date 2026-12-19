@@ -4,6 +4,8 @@
 
 ## Ein Motiv finden
 
+**[Galerie online öffnen](https://gecompat.github.io/Druckvorlagen/)** · Suche nach einem Spruch oder einer Motivnummer. Klicke für die Großansicht auf das Bild oder zum Herunterladen auf die gewünschte Variante unter dem Motiv.
+
 **Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen Schwarz und Farbe. Die Galerie braucht keinen Server.
 
 **Auf GitHub** kannst du das [Verzeichnis aller 3.873 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
