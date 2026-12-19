@@ -17,9 +17,9 @@ SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
 
 BESTAND
 01_Einzelmotive   146 Motive mit 94 zusätzlichen beidseitigen Fassungen
-02_Serien         206 Motive in 24 Serien, jeweils mit eigenem Ärmel
+02_Serien         265 Motive in 26 Serien, jeweils mit eigenem Ärmel
 03_GP              21 einzelne Monogramme
-Zusammen 352 Motive in acht Fassungen und 21 Zeichen, also 16.901 SVGs.
+Zusammen 411 Motive in acht Fassungen und 21 Zeichen, also 20.205 SVGs.
 
 NEUE SERIEN
 Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
@@ -36,8 +36,10 @@ Gesellschaftskritik               S21 Nicht zur Abstimmung
                                   S22 Wissenschaft und Fakten
                                   S23 Bildung und KI
                                   S24 Das wird man ja wohl noch …
+Projektmanagement                 S25 Der Termin steht
+                                  S26 Die Schätzung steht zur Verhandlung
 
-S11 bis S19 haben je sechs Motive, S20 hat zwölf und S21 bis S23 haben je fünf. S24 hat sieben Motive. Die Ärmelnummer zählt
+S11 bis S19 haben je sechs Motive, S20 hat zwölf und S21 bis S23 haben je fünf. S24 hat sieben Motive, S25 hat 21 und S26 hat 38. Die Ärmelnummer zählt
 den Spruch innerhalb seiner Serie, unabhängig von der Auflage.
 
 DRUCKVARIANTEN

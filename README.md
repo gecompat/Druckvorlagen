@@ -1,6 +1,6 @@
 # GP · Satire auf Stoff
 
-352 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 146 Einzelmotive, 206 Motive in 24 Serien und 21 GP-Monogramme.
+411 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 146 Einzelmotive, 265 Motive in 26 Serien und 21 GP-Monogramme.
 
 [Serie 21 · Nicht zur Abstimmung – TOP 1 / TOP 2 vergleichen](https://gecompat.github.io/Druckvorlagen/00_Start.html#vergleich-S21_01)
 
@@ -12,6 +12,10 @@ Im Vergleich wählt die Shirtfarbe automatisch die Druckfassung für hellen oder
 
 Ein Klick auf die Rubrik einer Kachel öffnet die ganze Serie oder Kategorie. Die Themenlinks darunter führen auch zu verwandten Motiven anderer Serien. [Büro & Arbeit](https://gecompat.github.io/Druckvorlagen/00_Start.html?thema=buero) umfasst zum Beispiel Führung, Gehalt und Arbeitszeit. Mehrere Wörter grenzen die Suche ein, etwa [Büro Meeting](https://gecompat.github.io/Druckvorlagen/00_Start.html?rubrik=all&q=B%C3%BCro+Meeting). Die [Themenliste](00_Themen.csv) ergänzt die Suchbegriffe im Verzeichnis.
 
+S26 „Die Schätzung steht zur Verhandlung“ umfasst 38 Motive über Aufwandsschätzungen und Kundenzusagen.
+
+S25 „Der Termin steht“ umfasst 21 Motive über Projektplanung, Termindruck und Managemententscheidungen.
+
 Die Rubrik E19 enthält die Originalentwürfe AI Assistant, Browser 404 und Die Last vieler (E144 bis E146).
 
 **[Galerie online öffnen](https://gecompat.github.io/Druckvorlagen/)** · Suche nach einem Spruch oder einer Motivnummer. Klicke für die Großansicht auf das Bild oder zum Herunterladen auf die gewünschte Variante unter dem Motiv.
@@ -20,7 +24,7 @@ Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein K
 
 **Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen den vier Gestaltungen. Die Galerie braucht keinen Server.
 
-**Auf GitHub** kannst du das [Verzeichnis aller 16.901 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
+**Auf GitHub** kannst du das [Verzeichnis aller 20.205 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
 
 - [Einzelmotive nach Thema](01_Einzelmotive/)
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
