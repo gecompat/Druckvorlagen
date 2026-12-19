@@ -48,7 +48,7 @@ function adjustPrint(source,path,name,signatureOnly=false){
     if(!/^#[a-f0-9]{6}$/i.test(fill))continue
     const text=part.getAttribute('fill-rule')==='nonzero'
     const d=part.getAttribute('d')
-    const signature=part===part.parentNode.lastElementChild
+    const signature=!text&&part===part.parentNode.lastElementChild
     if(ratio(fill)>=(text?3.15:2.55))continue
     if(part.hasAttribute('stroke'))continue
     if(mono){

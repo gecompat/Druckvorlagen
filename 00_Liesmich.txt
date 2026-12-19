@@ -13,9 +13,9 @@ SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
 
 BESTAND
 01_Einzelmotive   141 Motive mit 89 zusätzlichen beidseitigen Fassungen
-02_Serien         184 Motive in 20 Serien, jeweils mit eigenem Ärmel
+02_Serien         189 Motive in 21 Serien, jeweils mit eigenem Ärmel
 03_GP              21 einzelne Monogramme
-Zusammen 325 Motive in acht Fassungen und 21 Zeichen, also 15.429 SVGs.
+Zusammen 330 Motive in acht Fassungen und 21 Zeichen, also 15.709 SVGs.
 
 NEUE SERIEN
 Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
@@ -28,8 +28,9 @@ Schwurbler                        S17 Institut für gefühlte Fakten
                                   S18 Die Wahrheit im Abo
                                   S19 Selbstdenken für Fortgeschrittene
 Arbeitswelt                       S20 Der Mitarbeiter zählt
+Gesellschaftskritik               S21 Nicht zur Abstimmung
 
-S11 bis S19 haben je sechs Motive, S20 hat zwölf. Die Ärmelnummer zählt
+S11 bis S19 haben je sechs Motive, S20 hat zwölf und S21 fünf. Die Ärmelnummer zählt
 den Spruch innerhalb seiner Serie, unabhängig von der Auflage.
 
 DRUCKVARIANTEN

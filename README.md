@@ -1,6 +1,8 @@
 # GP · Satire auf Stoff
 
-325 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 141 Einzelmotive, 184 Motive in 20 Serien und 21 GP-Monogramme.
+330 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 141 Einzelmotive, 189 Motive in 21 Serien und 21 GP-Monogramme.
+
+[Serie 21 · Nicht zur Abstimmung – TOP 1 / TOP 2 vergleichen](https://gecompat.github.io/Druckvorlagen/00_Start.html#vergleich-S21_01)
 
 [BUDGET 403 FORBIDDEN auf 16 Shirtfarben vergleichen](https://gecompat.github.io/Druckvorlagen/00_Start.html#budget-403)
 
@@ -14,7 +16,7 @@ Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein K
 
 **Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen den vier Gestaltungen. Die Galerie braucht keinen Server.
 
-**Auf GitHub** kannst du das [Verzeichnis aller 15.429 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
+**Auf GitHub** kannst du das [Verzeichnis aller 15.709 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
 
 - [Einzelmotive nach Thema](01_Einzelmotive/)
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
