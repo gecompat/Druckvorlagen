@@ -100,5 +100,5 @@
 .loupe{position:fixed;left:0;top:0;width:min(265px,42vw,42vh);aspect-ratio:1;border-radius:50%;overflow:hidden;pointer-events:none;z-index:9999;background:white;box-shadow:0 0 0 3px white,0 0 0 4px #16372c77,0 5px 25px #0004;contain:strict}
 .loupe.onShirt{background:#efefeb}
 .loupe>img,.loupe>.garment{position:absolute;top:0;left:0;max-width:none!important;max-height:none!important;margin:0}
-@media(hover:hover) and (pointer:fine){.garment,#large,#wall figure img{cursor:crosshair}}
+@media(hover:hover) and (pointer:fine){#garmentView .garment,#zoom #large,#budgetCompare.single #editions .garment{cursor:crosshair}}
 @media print{.loupe{display:none}}

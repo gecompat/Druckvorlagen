@@ -30,7 +30,7 @@ function buildCopy(target){
   if(lens.parentNode!==host)host.append(lens)
   changed.observe(target,{attributes:true,subtree:true,attributeFilter:['src']})
 }
-const area='.garment, #large, #wall figure img'
+const area='#garmentView .garment, #zoom #large, #budgetCompare.single #editions .garment'
 document.addEventListener('pointermove',e=>{
   if(e.pointerType!=='mouse'||e.buttons)return hideLoupe()
   const target=e.target.closest(area)

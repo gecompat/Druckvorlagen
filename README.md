@@ -20,7 +20,7 @@ Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein K
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
 - [GP-Monogramme](03_GP/)
 
-Bewege die Maus über ein Motiv oder ein Shirt, um Details dreifach zu vergrößern. Am Ärmel vergrößert die Lupe fünffach. Die geschwungene Platzierung am Saum gilt nur für die Vorschau.
+Bewege die Maus in der geöffneten Einzelansicht über das Motiv oder Shirt, um Details dreifach zu vergrößern. Am Ärmel vergrößert die Lupe fünffach. Die geschwungene Platzierung am Saum gilt nur für die Vorschau.
 
 ## Tastatur in der Shirt-Einzelansicht
 
