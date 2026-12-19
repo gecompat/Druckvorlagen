@@ -10,7 +10,7 @@
 .topics a{text-decoration:none;border-bottom:1px dotted #79948a}
 .topics a:hover{border-color:currentColor}
 @media(max-width:680px){.bar #group,.bar #topic,.bar #ink,.bar #form{width:calc(50% - 5px);max-width:none;padding-inline:6px;font-size:14px}.bar #search{min-width:140px}.bar #reset{width:auto}}
-</style><link rel="stylesheet" href="shirt.css?v=9"></head>
+</style><link rel="stylesheet" href="shirt.css?v=9"><link rel="stylesheet" href="teams.css"></head>
 <body><header><img src="03_GP/GP_01E.svg" alt="GP"><div><small>GP &nbsp; / &nbsp; T-SHIRT &amp; SWEATSHIRT</small><h1>Satire auf Stoff</h1><p>146 Einzelmotive &nbsp;·&nbsp; 26 Serien mit 265 Motiven &nbsp;·&nbsp; 21 Monogramme</p></div></header>
 <nav><div class="bar"><select id="group" aria-label="Kollektion"><option value="all">Alle Motive</option><option value="top" selected>Auswahl · 32 Motive</option><option value="new">Neu · 152 Motive</option><option value="S26">S26 · Die Schätzung steht zur Verhandlung</option><option value="S25">S25 · Der Termin steht</option><option value="S24">S24 · Das wird man ja wohl noch …</option><option value="S23">S23 · Bildung und KI</option><option value="S22">S22 · Wissenschaft und Fakten</option><option value="S21">S21 · Nicht zur Abstimmung</option><option value="S20">S20 · Der Mitarbeiter zählt</option><option value="R1">Kritik an der Obrigkeit</option><option value="R2">Gesellschaftskritik</option><option value="R3">Schwurbler</option><option value="U">Eigene Vorlagen</option><option value="S">Alle Serien</option><option value="E">Einzelmotive</option><option value="G">GP-Monogramme</option></select>
 <select id="topic" aria-label="Lebensbereich und Thema"><option value="">Alle Themen</option></select><select id="ink" aria-label="Druckfarbe"><option value="M">M · Monochrom</option><option value="F">F · Vollton</option><option value="C" selected>C · Vollfarbe</option><option value="D">D · Illustration</option></select><select id="form" aria-label="Variante"><option value="A2">A2 · Grafik vorne</option><option value="B2">B2 · Grafik vorne und hinten</option><option value="A1">A1 · Typografie vorne</option><option value="B1">B1 · Typografie vorne und hinten</option><option value="C_">C · Ärmel</option></select>
@@ -28,7 +28,26 @@
 <feFuncR id="dye0" type="linear"/><feFuncG id="dye1" type="linear"/><feFuncB id="dye2" type="linear"/><feFuncA type="linear" slope="4" intercept="-2.5"/>
 </feComponentTransfer></filter></defs></svg>
 <div id="fitting"><div class="switch"><button id="onPaper" aria-pressed="true">Druckmotiv</button><button id="onShirt" aria-pressed="false">T-Shirt</button></div>
-<select id="surface" aria-label="Stoffhelligkeit"><option value="auto">Stoff · Automatisch</option><option value="light">Heller Stoff</option><option value="dark">Dunkler Stoff</option></select><button id="compareButton">Budget 403 · Vier Varianten vergleichen</button><div id="palette" hidden><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="swatches"></div></div></div>
+<select id="surface" aria-label="Stoffhelligkeit"><option value="auto">Stoff · Automatisch</option><option value="light">Heller Stoff</option><option value="dark">Dunkler Stoff</option></select><button id="teOpen" aria-haspopup="dialog">Teams-Hintergrund</button><button id="compareButton">Budget 403 · Vier Varianten vergleichen</button><div id="palette" hidden><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="swatches"></div></div></div>
+<dialog id="teamsEditor" aria-labelledby="teamsTitle">
+ <div class="teHead"><h2 id="teamsTitle">Teams-Hintergrund</h2><button id="teClose" aria-label="Schließen">×</button></div>
+ <div class="teLayout">
+  <section class="teRoom" aria-label="Büro und Vorschau">
+   <div class="switch" id="teRooms"><button data-room="modern">Modernes Büro</button><button data-room="technik">Computerbüro</button><button data-room="loft">Loft am See</button><button data-room="huette">Alpenstube</button><button data-room="chaos">Hardware-Chaos</button><button data-room="kueche">Küche</button><button data-room="grossraum">Großraumbüro</button><button data-room="glas">IT-Büro hinter Glas</button><button data-room="redaktion">Großraumredaktion</button><button data-room="cowork">Coworking-Loft</button><button data-room="datenlabor">Datenlabor bei Nacht</button><button data-room="aquarium">Aquarium</button><button data-room="spiel">Familienzimmer</button><button data-room="bett">Dachzimmer</button><button data-room="musik">Musikzimmer</button><button data-room="retro">Retrocomputer</button><button data-room="server">Homelab</button><button data-room="bastler">Robotikwerkstatt</button></div>
+   <div id="teStage"><canvas width="1920" height="1080" aria-label="Vorschau des Teams-Hintergrunds"></canvas><svg id="tePerson" viewBox="0 0 1000 562.5" aria-hidden="true" style="display:none"><path fill="#18333a" fill-opacity=".92" stroke="#fff9" stroke-width="2" d="M259 569Q265 471 300 449L427 394Q449 377 440 334L414 293Q387 287 391 230L398 224Q369 72 500 69Q631 72 602 224L609 230Q613 287 586 293L560 334Q551 377 573 394L700 449Q735 471 741 569Z"/></svg></div>
+   <div id="teSlots"></div>
+   <div class="teSettings"><label>Motivgröße <input type="range" min="45" max="100" step="1" id="teSize"><output for="teSize" id="tePercent"></output></label><label class="seat"><input id="teSeat" type="checkbox"> Sitzprobe</label><button id="teSwap">Rahmen tauschen</button><button id="teClear">Leeren</button></div>
+   <div class="teExport"><span id="teStatus" role="status"></span><button id="teSave" disabled>PNG herunterladen</button></div>
+  </section>
+  <section class="tePicker" aria-label="Motivauswahl">
+   <h3 id="teLabel">Motiv wählen</h3>
+   <input type="search" id="teSearch" placeholder="Spruch, Nummer, Thema …" aria-label="Hintergrundmotive suchen">
+   <select id="teGroup" aria-label="Serie oder Rubrik"><option value="">Alle Serien und Rubriken</option></select>
+   <span id="teCount" aria-live="polite"></span>
+   <div id="teChoices"></div>
+  </section>
+ </div>
+</dialog>
 <dialog id="studio" aria-labelledby="studioTitle">
 <button id="exitStudio" aria-label="Vorschau schließen">×</button>
 <div class="room"><div class="imageStage"><div id="garmentView"></div></div><aside>
@@ -212,4 +231,4 @@ if(location.protocol!=='file:'){
  indexOwn([])
 }else try{indexOwn(JSON.parse(localStorage.getItem(cacheKey)||'[]'))}catch{indexOwn([])}
 restoreBrowse()
-</script></body></html>
+</script><script src="teams.js"></script></body></html>

@@ -1,0 +1,66 @@
+#teOpen,#teSave{background:#135342;color:white;font-weight:650;border:1px solid #135342;padding:10px 16px}
+#teOpen:hover,#teSave:hover{background:#0b402f}
+#teamsEditor{width:min(1360px,96vw);max-height:94dvh;color:#142d28;padding:clamp(12px,2vw,28px);background:#faf9f6;overscroll-behavior:contain}
+#teamsEditor button{cursor:pointer}
+#teamsEditor button:disabled{opacity:.55;cursor:default}
+#teamsEditor :focus-visible{outline:3px solid #277872;outline-offset:2px}
+#teamsEditor h2,#teamsEditor h3{margin:0;line-height:1.15;letter-spacing:-.025em}
+#teamsEditor h2{font-size:clamp(21px,2vw,32px)}
+#teamsEditor .teHead{margin-bottom:18px}
+#teClose{font-size:27px;line-height:1;border:0;background:transparent;color:inherit;padding:5px 10px}
+#teamsEditor .teLayout{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,29vw,385px);align-items:stretch;gap:22px}
+.teRoom,.tePicker{min-width:0;display:flex;flex-direction:column;gap:13px}
+#teStage{position:relative;background:#e4e6df;border-radius:8px;overflow:hidden;aspect-ratio:16/9}
+#teStage canvas{width:100%;height:auto;display:block}
+#teStage button{position:absolute;background:transparent;border:0;border-radius:1px;padding:0}
+#teStage button:hover,#teStage button:focus-visible{box-shadow:0 0 0 3px white,0 0 0 6px #135342}
+#teamsEditor #teSlots{flex-wrap:nowrap;align-items:stretch}
+#teSlots button{min-width:0;flex:1;background:white;text-align:left;border:1px solid #c9d2cd;color:inherit;padding:10px 12px}
+#teSlots button[aria-pressed=true],#teChoices button[aria-pressed=true]{background:#e5f2ea;border-color:#135342;box-shadow:inset 0 0 0 1px #135342}
+#teSlots strong,#teSlots span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#teSlots strong,#teChoices small{font:700 13px Consolas,monospace;color:#125541}
+#teSlots span{font-size:14px;margin-top:3px}
+#teamsEditor .teSettings{justify-content:flex-start;gap:9px;font-size:14px}
+.teSettings label{flex:1;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.teSettings input{accent-color:#135342;min-width:60px;width:100%;max-width:210px;padding:0}
+.teSettings button{color:#154b39;font-size:13px;padding:7px 10px;background:white}
+#tePercent{min-width:47px;font-variant-numeric:tabular-nums}
+#teamsEditor .teExport{border-top:1px solid #d5dad6;padding-top:13px;margin-top:auto}
+#teStatus,#teCount{font-size:13px;color:#51655c}
+#teStatus{flex:1}
+#teamsEditor .tePicker{background:white;border:1px solid #d7dcd7;border-radius:10px;padding:15px;gap:10px}
+.tePicker input,.tePicker select{flex:0 0 auto;width:100%;min-width:0;font:inherit;padding:9px}
+#teamsEditor #teChoices{display:block;flex:1 1 0;min-height:180px;overflow:auto;overscroll-behavior:contain;padding:3px 5px 4px 3px}
+#teChoices button{display:grid;grid-template-columns:58px 1fr;width:100%;align-items:center;text-align:left;gap:10px;border:1px solid #dde4de;color:#1b2926;font-size:14px;line-height:1.25;background:white;margin-bottom:7px;padding:8px;overflow-wrap:anywhere}
+#teChoices button:hover{border-color:#135342;background:#f0f7f2}
+#teChoices small{display:block;margin-bottom:3px;letter-spacing:0}
+#teChoices img{width:58px;height:63px;object-fit:contain;background:white;padding:2px}
+#teChoices span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:850px){
+ #teamsEditor .teLayout{grid-template-columns:100%;gap:12px}
+ #teamsEditor .teRoom{gap:9px}
+ #teamsEditor #teChoices{flex-basis:300px}
+ #teamsEditor .teSettings label{flex-basis:100%}
+ #teamsEditor .teExport{padding-top:8px}
+ #teamsEditor .teHead{margin-bottom:10px}
+ #teamsEditor .tePicker{padding:10px}
+ #teamsEditor #teSave{font-size:14px}
+ #teSlots button{padding:7px}
+}
+
+#teamsEditor .teSettings button:hover{background:#e5f2ea}
+#teamsEditor #teChoices button{text-wrap:pretty}
+#teamsEditor .teRoom{align-self:start;width:100%}
+#teStage{flex:none}
+@media(min-width:851px) and (max-height:820px){
+ #teamsEditor{width:min(96vw,calc(135dvh + 200px));padding:16px}
+ #teamsEditor .teRoom{gap:8px}
+ #teamsEditor .teHead{margin-bottom:10px}
+ #teamsEditor .tePicker{gap:7px}
+}
+#teamsEditor #teRooms{width:100%;justify-content:flex-start;gap:3px}
+#teRooms button{flex:auto}
+#tePerson{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#teamsEditor .teSettings label.seat{flex:0 0 auto;cursor:pointer}
+#teSeat{flex:none;min-width:0;width:17px;height:17px;margin:0}
+@media(max-width:850px){#teRooms button{padding:6px 8px;font-size:13px}}

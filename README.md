@@ -70,3 +70,9 @@ Die [Anleitung](00_Liesmich.txt) erklärt Druckmaße und den Import eigener Seri
 ## Freie Nutzung
 
 [CC0 1.0 Universal](LICENSE) · Du darfst die Vorlagen kopieren, bearbeiten, weitergeben und kommerziell nutzen. Eine Namensnennung ist nicht erforderlich.
+
+## Teams-Hintergründe
+
+Öffne in der Galerie „Teams-Hintergrund“ und wähle einen der 18 Räume. Mit „Sitzprobe“ blendest du zur Kontrolle eine Silhouette ein. Sie bleibt beim Export ausgeblendet. Klicke auf einen Rahmen oder das Poster und suche nach Motivnummer, Spruch oder Thema. Die Größe lässt sich für jeden Platz einzeln einstellen. „PNG herunterladen“ speichert die Vorschau ohne Bedienelemente in 1920 × 1080 Pixeln.
+
+Für die lokale Nutzung behalte den Ordner teams neben 00_Start.html. Der Export funktioniert in aktuellen Browsern ohne externe Dienste.
