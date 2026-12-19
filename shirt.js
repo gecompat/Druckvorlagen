@@ -107,3 +107,39 @@ function garment(t,files,active,links){
   return wrap
 }
 
+
+const comparison=el('budgetCompare')
+const editions={M:'Monochrom',F:'Vollton',C:'Vollfarbe',D:'Illustration'}
+function openComparison(){
+  if(!el('editions').children.length){
+    colors(el('compareColors'))
+    for(const [code,name] of Object.entries(editions)){
+      const path='Vergleich/Budget-403/'+code+'-'+name+'.svg'
+      const column=node('section'), frame=node('span','','garment')
+      const print=node('img','','print'), download=node('a','SVG herunterladen')
+      print.alt='Budget 403 · '+name
+      print.src=download.href=url(path)
+      download.download=path.split('/').pop()
+      download.setAttribute('aria-label',name+' als SVG herunterladen')
+      frame.append(node('span','','cloth'),print)
+      column.append(node('h3',code+' · '+name),frame,download)
+      el('editions').append(column)
+    }
+  }
+  tint(fabric)
+  if(!comparison.open)comparison.showModal()
+  comparison.scrollTop=0
+}
+el('compareButton').onclick=openComparison
+el('compareClose').onclick=()=>comparison.close()
+el('compareZoom').onclick=()=>{
+  const detail=comparison.classList.toggle('detail')
+  el('compareZoom').setAttribute('aria-pressed',detail)
+  el('compareZoom').textContent=detail?'Ganzes Shirt':'Druck vergrößern'
+}
+const checkComparison=()=>{if(location.hash==='#budget-403')openComparison()}
+window.addEventListener('hashchange',checkComparison)
+comparison.onclose=()=>{
+  if(location.hash==='#budget-403')history.replaceState(null,'',location.pathname+location.search)
+}
+checkComparison()

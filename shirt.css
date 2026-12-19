@@ -43,3 +43,28 @@
  #fitting{gap:8px}
 }
 @media print{#fitting,.sides,.tryOn:not(:has(.garment)){display:none}}
+
+#compareButton,.compareLink{background:white;color:#135342;border-color:#135342;font-weight:600;font-size:14px}
+.compareLink{width:100%;margin-top:10px}
+#budgetCompare{width:min(1550px,97vw);padding:clamp(12px,2vw,30px)}
+#budgetCompare h2{margin:0;line-height:1.15;font-size:clamp(20px,2.4vw,32px)}
+#compareClose{background:white;color:#135342;padding:3px 11px;font-size:21px}
+#budgetCompare .compareTools{margin:18px 0;justify-content:flex-start;gap:14px}
+#compareColors{justify-content:flex-start}
+#compareZoom{margin-left:auto;font-size:14px}
+#editions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#editions section{text-align:center;background:#f1f1ee;border-radius:8px;overflow:hidden}
+#editions h3{margin:14px 0 6px;font-size:clamp(14px,1.3vw,19px)}
+#editions a{display:block;color:#135342;font-weight:600;font-size:14px;padding:12px 0}
+#editions .garment{max-width:60vh;margin:auto}
+#budgetCompare.detail .cloth{transform-origin:50% 34.33%;transform:scale(2.35)}
+#budgetCompare.detail .print{width:75.2%;height:101.05%;top:3%;left:12.4%}
+#budgetCompare .muted{margin-top:14px;font-size:13px}
+@media(max-width:800px){
+ #editions{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ #budgetCompare .compareTools{display:grid;grid-template-columns:1fr auto;gap:5px;margin:9px 0;font-size:13px}
+ #compareColors{grid-area:2/1/3/3;display:grid;grid-template-columns:repeat(8,1fr);gap:8px;max-width:370px}
+ #compareZoom{font-size:12px;padding:6px}
+ #editions a{font-size:12px}
+ #budgetCompare h2{max-width:80%;font-size:17px}
+}
