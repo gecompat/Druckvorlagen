@@ -1,8 +1,8 @@
 const fabrics = {
-  Weiß:'#fafafa', Natur:'#ebdec3', Hellgrau:'#bfc3c7', Anthrazit:'#494c51',
-  Schwarz:'#24252a', Marine:'#233454', Königsblau:'#2458bb', Himmelblau:'#a9d6eb',
-  Petrol:'#08777b', Waldgrün:'#28583e', Oliv:'#767849', Gelb:'#ffcb31',
-  Orange:'#ef7226', Rot:'#cc2435', Bordeaux:'#81243e', Rosa:'#f4baca'
+  Weiß:'#FFFFFF', Naturweiß:'#ECE7E0', Hellgrau:'#C8C9C7', Anthrazit:'#535253',
+  Schwarz:'#25282A', Marine:'#263147', Königsblau:'#005A92', Himmelblau:'#9BB7D4',
+  Petrol:'#006E7F', Waldgrün:'#2F472C', Oliv:'#676247', Gelb:'#F7B718',
+  Orange:'#F4633A', Rot:'#BD162C', Bordeaux:'#6A2A39', Rosa:'#F2C1D1'
 }
 let fabric='Weiß', shirtMode=false, preferredSide='Vorne'
 const studio=el('studio'), palette=el('palette')
