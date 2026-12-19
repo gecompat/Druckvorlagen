@@ -1,0 +1,85 @@
+﻿GP  /  SATIRE AUF STOFF
+Gesamtkollektion vom 19. Dezember 2026
+
+Öffne 00_Start.html im Browser. Alle Serien sind integriert. Lass die Unterordner neben der Startdatei.
+
+KATALOG
+Die Startauswahl zeigt ein Beispiel jeder Serie und E022. Oben wechselst
+du zwischen Farbe und Schwarz-Weiß, wählst das Motiv oder suchst nach
+einem Begriff. Die Suche springt aus der Startauswahl in den Gesamtbestand.
+Ein Klick aufs Bild öffnet die Großansicht. Die Schaltflächen öffnen die
+SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
+00_Verzeichnis.csv enthält je eine Zeile pro mitgelieferter SVG.
+
+BESTAND
+01_Einzelmotive   141 Motive mit 89 zusätzlichen beidseitigen Fassungen
+02_Serien         184 Motive in 20 Serien, jeweils mit eigenem Ärmel
+03_GP              21 einzelne Monogramme
+Zusammen 325 Motive in zwei Farbversionen und 21 Zeichen, also 3.873 SVGs.
+
+NEUE SERIEN
+Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
+                                  S12 Demokratie Premium
+                                  S13 Amt für vollständige Transparenz
+Gesellschaftskritik               S14 Der wahre Preis
+                                  S15 Vom Tellerwäscher zum Erben
+                                  S16 Hauptsache, es sieht gut aus
+Schwurbler                        S17 Institut für gefühlte Fakten
+                                  S18 Die Wahrheit im Abo
+                                  S19 Selbstdenken für Fortgeschrittene
+Arbeitswelt                       S20 Der Mitarbeiter zählt
+
+S11 bis S19 haben je sechs Motive, S20 hat zwölf. Die Ärmelnummer zählt
+den Spruch innerhalb seiner Serie, unabhängig von der Auflage.
+
+DRUCKVARIANTEN
+A1   Typografie, kompletter Spruch vorne
+A2   Grafik, kompletter Spruch vorne
+B1   Typografie, Vorderseite und Rücken
+B2   Grafik, Vorderseite und Rücken
+C    Optionaler Ärmel zu jeder Seriennummer
+Bei B bitte Vorder- und Rückseite derselben Kennung und Farbe verwenden.
+Dateien mit _Farbe vor .svg sind die mehrfarbigen Fassungen. Die schwarze
+Ausführung trägt keinen Farbzusatz. GP 09E mit © steht unten rechts bei A
+und auf dem Rücken bei B. GP 01E steht auf dem nummerierten Ärmel.
+
+EIGENE MOTIVE UND SERIEN ERGÄNZEN
+1. Lege unter dem Ordner mit 00_Start.html z. B. diese Struktur an.
+   04_Eigene/Neue Serie/Mein Motiv.svg
+   Jeder Unterordner direkt unter 04_Eigene wird als eigene Serie geführt.
+   Vermeide gleichnamige Dateien und verwende nur vertrauenswürdige SVGs.
+2. Für mehrere Druckvarianten verwende denselben Basisnamen im selben
+   Ordner und füge die folgenden Kürzel an. Es sind auch Teilsets möglich.
+   Pause_A1_Typo_Vorne.svg
+   Pause_A2_Grafik_Vorne.svg
+   Pause_B1_Typo_Vorne.svg
+   Pause_B1_Typo_Hinten.svg
+   Pause_B2_Grafik_Vorne.svg
+   Pause_B2_Grafik_Hinten.svg
+   Pause_C_Aermel.svg
+   Pause_B2_Grafik_Vorne_Farbe.svg
+   Pause_B2_Grafik_Hinten_Farbe.svg
+3. Öffne 00_Start.html in einem aktuellen Browser, z. B. Edge oder Chrome.
+   Unter „Eigene Vorlagen und Serien einlesen“ wählst du den gesamten
+   Kollektionsordner einschließlich 00_Start.html. Die Browserabfrage zur
+   Ordnerauswahl ist lokal. Diese Seite sendet keine Daten ins Internet.
+   Neue Pfade werden unter „Eigene Vorlagen“ und je Serie angezeigt.
+   Die Galerie speichert nur relative Pfade eigener SVGs im lokalen
+   Browserspeicher, soweit verfügbar. Nach Änderungen, einem Umzug oder
+   bei gesperrtem Speicher bitte den Ordner erneut auswählen.
+   Das CSV-Verzeichnis bildet nur den Lieferumfang ab. Die Ordnerauswahl
+   ändert weder SVGs noch CSV oder HTML. Ein mitgeliefertes Katalogupdate
+   erkennt die darin enthaltenen Motive direkt nach dem Entpacken.
+
+DRUCKHINWEISE
+Die mitgelieferten SVGs haben transparente Hintergründe, geschlossene
+Vektorpfade und in Pfade umgewandelte Schrift. Die Farbvarianten sind für
+helle Stoffe angelegt. Helle Freiflächen zeigen die Farbe des Textils.
+Die angelegten Maße sind Vorschläge. Der Hauptdruck ist höchstens 285 mm
+breit und 357 mm hoch, der Ärmel 92 mm breit. Beim Skalieren die Proportionen
+beibehalten. Bitte vor der Produktion Mindeststrichstärke, Aussparungen,
+Druckfarben und eventuelle Weißunterlegung mit dem Betrieb abstimmen.
+Der Farbaufbau enthält teils überlagerte Flächen. Bei Siebdruck oder
+Folienplot müssen diese gegebenenfalls separiert bzw. ausgespart werden.
+Ein physischer Probedruck und eine markenrechtliche Prüfung stehen aus.
+

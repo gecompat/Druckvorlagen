@@ -1,0 +1,28 @@
+# GP · Satire auf Stoff
+
+325 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 141 Einzelmotive, 184 Motive in 20 Serien und 21 GP-Monogramme.
+
+## Ein Motiv finden
+
+**Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen Schwarz und Farbe. Die Galerie braucht keinen Server.
+
+**Auf GitHub** kannst du das [Verzeichnis aller 3.873 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
+
+- [Einzelmotive nach Thema](01_Einzelmotive/)
+- [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
+- [GP-Monogramme](03_GP/)
+
+## Druckdateien auswählen
+
+| Gestaltung | Vorderseite | Vorderseite und Rücken |
+| --- | --- | --- |
+| Typografie | A1 | B1 |
+| Illustration | A2 | B2 |
+
+Für B1 und B2 gehören Vorderseite und Rücken mit derselben Motivnummer und Farbversion zusammen. C kennzeichnet den passenden Ärmel. Mehrfarbige Dateien enden auf `_Farbe.svg`. Der transparente Hintergrund lässt die Stofffarbe durchscheinen.
+
+Die [Anleitung](00_Liesmich.txt) erklärt Druckmaße und den Import eigener Serien. Ein physischer Probedruck und eine Markenprüfung stehen noch aus.
+
+## Freie Nutzung
+
+[CC0 1.0 Universal](LICENSE) · Du darfst die Vorlagen kopieren, bearbeiten, weitergeben und kommerziell nutzen. Eine Namensnennung ist nicht erforderlich.
