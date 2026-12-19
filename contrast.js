@@ -30,6 +30,8 @@ function adjustPrint(source,path,name,signatureOnly=false){
   const neutral=pale?'#FFFFFF':'#08121E'
   let changed=false
   for(const part of doc.querySelectorAll('path')){
+    // The carton lettering sits on its own printed background.
+    if(part.closest('[data-fixed-ink]'))continue
     const fill=part.getAttribute('fill')||part.parentNode.getAttribute('fill')||'#000000'
     if(fill.startsWith('url(#')&&part.getAttribute('fill-rule')==='nonzero'){
       const gradient=doc.getElementById(fill.slice(5,-1))

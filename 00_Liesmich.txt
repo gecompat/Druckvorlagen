@@ -4,7 +4,7 @@ Gesamtkollektion vom 19. Dezember 2026
 Öffne 00_Start.html im Browser. Alle Serien sind integriert. Lass die Unterordner neben der Startdatei.
 
 KATALOG
-Die Startauswahl zeigt ein Beispiel jeder Serie und E022. Oben wechselst
+Die Startauswahl zeigt ein Beispiel jeder Serie sowie E022, E142 und E143. Oben wechselst
 du zwischen vier Gestaltungen, wählst das Motiv oder suchst nach
 einem Begriff. Die Suche springt aus der Startauswahl in den Gesamtbestand.
 Klicke auf die Rubrik der Kachel für alle Motive dieser Rubrik.
@@ -16,10 +16,10 @@ SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
 00_Verzeichnis.csv enthält je eine Zeile pro mitgelieferter SVG.
 
 BESTAND
-01_Einzelmotive   141 Motive mit 89 zusätzlichen beidseitigen Fassungen
-02_Serien         199 Motive in 23 Serien, jeweils mit eigenem Ärmel
+01_Einzelmotive   143 Motive mit 91 zusätzlichen beidseitigen Fassungen
+02_Serien         206 Motive in 24 Serien, jeweils mit eigenem Ärmel
 03_GP              21 einzelne Monogramme
-Zusammen 340 Motive in acht Fassungen und 21 Zeichen, also 16.269 SVGs.
+Zusammen 349 Motive in acht Fassungen und 21 Zeichen, also 16.757 SVGs.
 
 NEUE SERIEN
 Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
@@ -35,8 +35,9 @@ Arbeitswelt                       S20 Der Mitarbeiter zählt
 Gesellschaftskritik               S21 Nicht zur Abstimmung
                                   S22 Wissenschaft und Fakten
                                   S23 Bildung und KI
+                                  S24 Das wird man ja wohl noch …
 
-S11 bis S19 haben je sechs Motive, S20 hat zwölf und S21 bis S23 haben je fünf. Die Ärmelnummer zählt
+S11 bis S19 haben je sechs Motive, S20 hat zwölf und S21 bis S23 haben je fünf. S24 hat sieben Motive. Die Ärmelnummer zählt
 den Spruch innerhalb seiner Serie, unabhängig von der Auflage.
 
 DRUCKVARIANTEN
