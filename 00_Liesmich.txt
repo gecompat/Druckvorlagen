@@ -4,7 +4,7 @@ Gesamtkollektion vom 19. Dezember 2026
 Öffne 00_Start.html im Browser. Alle Serien sind integriert. Lass die Unterordner neben der Startdatei.
 
 KATALOG
-Die Startauswahl zeigt ein Beispiel jeder Serie sowie E022, E142 und E143. Oben wechselst
+Die Startauswahl zeigt ein Beispiel jeder Serie sowie E022 und E142 bis E146. Oben wechselst
 du zwischen vier Gestaltungen, wählst das Motiv oder suchst nach
 einem Begriff. Die Suche springt aus der Startauswahl in den Gesamtbestand.
 Klicke auf die Rubrik der Kachel für alle Motive dieser Rubrik.
@@ -16,10 +16,10 @@ SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
 00_Verzeichnis.csv enthält je eine Zeile pro mitgelieferter SVG.
 
 BESTAND
-01_Einzelmotive   143 Motive mit 91 zusätzlichen beidseitigen Fassungen
+01_Einzelmotive   146 Motive mit 94 zusätzlichen beidseitigen Fassungen
 02_Serien         206 Motive in 24 Serien, jeweils mit eigenem Ärmel
 03_GP              21 einzelne Monogramme
-Zusammen 349 Motive in acht Fassungen und 21 Zeichen, also 16.757 SVGs.
+Zusammen 352 Motive in acht Fassungen und 21 Zeichen, also 16.901 SVGs.
 
 NEUE SERIEN
 Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
