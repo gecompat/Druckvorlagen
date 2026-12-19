@@ -57,7 +57,9 @@ document.addEventListener('pointermove',e=>{
       cloth.style.transform='scale('+power+')'
       if(target.closest('#budgetCompare.detail')){
         cloth.style.transformOrigin='0 0'
-        cloth.style.transform='scale('+power+') translate(-67.5%, -46.3455%) scale(2.35)'
+        const source=getComputedStyle(target.querySelector('.cloth'))
+        const [ox,oy]=source.transformOrigin.split(' ')
+        cloth.style.transform='scale('+power+') translate('+ox+','+oy+') '+source.transform+' translate(-'+ox+',-'+oy+')'
       }
     }
     const dx=e.clientX-x+radius-(e.clientX-left)*power

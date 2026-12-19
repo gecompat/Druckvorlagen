@@ -26,16 +26,31 @@ function adjustPrint(source,path,name,signatureOnly=false){
     return (Math.max(l,base)+.05)/(Math.min(l,base)+.05)
   }
   const pale=ratio('#FFFFFF')>ratio('#000000')
-  const mono=!path.endsWith('_Farbe.svg')
+  const mono=!/_(Farbe|Vollfarbe|Illustration)(?:_Dunkel)?\.svg$/.test(path)
   const neutral=pale?'#FFFFFF':'#08121E'
   let changed=false
   for(const part of doc.querySelectorAll('path')){
     const fill=part.getAttribute('fill')||part.parentNode.getAttribute('fill')||'#000000'
+    if(fill.startsWith('url(#')&&part.getAttribute('fill-rule')==='nonzero'){
+      const gradient=doc.getElementById(fill.slice(5,-1))
+      const stops=Array.from(gradient?.querySelectorAll('stop')||[])
+      if(stops.some(s=>ratio(s.getAttribute('stop-color'))<2.8)){
+        for(const stop of stops){
+          const c=stop.getAttribute('stop-color')
+          const values=c.slice(1).match(/../g).map(h=>parseInt(h,16))
+          const amount=pale ? .5 : .43
+          stop.setAttribute('stop-color','#'+values.map(v=>Math.round(v*(1-amount)+(pale?255:0)*amount).toString(16).padStart(2,'0')).join(''))
+        }
+        changed=true
+      }
+      continue
+    }
     if(!/^#[a-f0-9]{6}$/i.test(fill))continue
     const text=part.getAttribute('fill-rule')==='nonzero'
     const d=part.getAttribute('d')
     const signature=part===part.parentNode.lastElementChild
     if(ratio(fill)>=(text?3.15:2.55))continue
+    if(part.hasAttribute('stroke'))continue
     if(mono){
       part.setAttribute('fill',pale?'#FFFFFF':'#000000')
     }else if(text||signature){
@@ -53,32 +68,41 @@ function adjustPrint(source,path,name,signatureOnly=false){
     }
     changed=true
   }
-  if(signatureOnly)return Array.from(doc.querySelectorAll('path'),p=>[p.getAttribute('fill'),p.getAttribute('stroke')].join(':')).join('|')
+  if(signatureOnly)return Array.from(doc.querySelectorAll('path,stop'),p=>[p.getAttribute('fill'),p.getAttribute('stroke'),p.getAttribute('stop-color')].join(':')).join('|')
   if(!changed)return null
   return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(doc))
 }
 function adaptPreview(img){
-  const path=img.dataset.print
-  const name=img.closest('#studio')?(inkFor.value||fabric):fabric
-  if(!path||!img.isConnected||img.dataset.tone===name)return
-  img.dataset.tone=name
   const studioImage=img.closest('#studio')
+  if(!img.dataset.print||!img.isConnected)return
+  const name=studioImage?(inkFor.value||fabric):fabric
+  const dark=studioImage&&inkFor.value?darkFabrics.has(name):isDark()
+  const path=editionPath(img.dataset.print,studioImage?studioEdition.value:ink.value,dark)
+  const ticket=name+'|'+path
+  if(img.dataset.tone===ticket)return
+  img.dataset.tone=ticket
   const note=el('inkNote')
   if(studioImage)note.textContent='Kontrast wird geprüft …'
   const link=studioImage?el('studioDownload'):img.closest('article')?.querySelector('.links .active')
   if(link){link.removeAttribute('href');link.download=path.split('/').pop()}
+  if(location.protocol==='file:'||surface.value!=='auto'&&!(studioImage&&inkFor.value)){
+    img.src=url(path)
+    if(link)link.href=url(path)
+    if(studioImage)note.textContent=dark?'Für dunklen Stoff':'Für hellen Stoff'
+    return
+  }
   readPrint(path).then(source=>{
-    if(!img.isConnected||img.dataset.tone!==name)return
-    const adjusted=adjustPrint(source,path,name)
+    if(!img.isConnected||img.dataset.tone!==ticket)return
+    const adjusted=path.includes('/S01_02_A2_')?null:adjustPrint(source,path,name)
     img.src=adjusted||url(path)
     if(link&&!adjusted)link.href=url(path)
     if(link&&adjusted){
       link.href=adjusted
       link.download=path.split('/').pop().replace('.svg','_'+name+'.svg')
     }
-    if(studioImage)note.textContent=adjusted?'Kontrast angepasst · SVG in dieser Farbfassung':'Originalfarben'
+    if(studioImage)note.textContent=(dark?'Dunkler Stoff':'Heller Stoff')+(adjusted?' · Kontrast angepasst':'')
   }).catch(()=>{
-    if(!img.isConnected||img.dataset.tone!==name)return
+    if(!img.isConnected||img.dataset.tone!==ticket)return
     img.src=url(path)
     if(link)link.href=url(path)
     if(studioImage)note.textContent='Originalfarben · Kontrast prüfen'
@@ -98,13 +122,14 @@ const watchPrints=new IntersectionObserver(entries=>{
 async function nextPrint(delta){
   const img=el('garmentView').querySelector('img')
   if(!img?.dataset.print)return
-  const path=img.dataset.print
-  const source=await readPrint(path).catch(()=>null)
-  if(!source||!img.isConnected||!studio.open)return
+  const paths=[false,true].map(d=>editionPath(img.dataset.print,studioEdition.value,d))
+  const sources=await Promise.all(paths.map(f=>location.protocol==='file:'?null:readPrint(f).catch(()=>null)))
+  if(!img.isConnected||!studio.open)return
   const choices=new Map()
   let current=0
   for(const name of ['',...Object.keys(fabrics)]){
-    const signature=adjustPrint(source,path,name||fabric,true)
+    const dark=Number(name?darkFabrics.has(name):isDark()),path=paths[dark]
+    const signature=path+(sources[dark]&&!path.includes('/S01_02_A2_')?adjustPrint(sources[dark],path,name||fabric,true):'')
     if(!choices.has(signature))choices.set(signature,name)
     if(name===inkFor.value)current=Array.from(choices.keys()).indexOf(signature)
   }

@@ -102,3 +102,13 @@
 .loupe>img,.loupe>.garment{position:absolute;top:0;left:0;max-width:none!important;max-height:none!important;margin:0}
 @media(hover:hover) and (pointer:fine){#garmentView .garment,#zoom #large,#budgetCompare.single #editions .garment{cursor:crosshair}}
 @media print{.loupe{display:none}}
+.darkPaper{background:#242935;border-radius:6px;padding:8px}
+#studioEdition,#comparePage{font-size:14px;padding:7px}
+#studioEdition{display:block;width:100%;margin:12px 0 7px}
+#compareTitle{max-width:90%;overflow-wrap:anywhere}
+#budgetCompare h2{font-size:clamp(16px,1.9vw,25px)}
+#comparePage{margin-top:12px}
+#budgetCompare.detail .garment[data-side="Rücken"] .print{top:3%}
+#budgetCompare.detail .garment[data-side="Ärmel"] .print{width:78%;height:96%;left:11%;top:2%}
+#budgetCompare.detail .garment[data-side="Ärmel"] .cloth{transform-origin:58.4% 30.56%;transform:scale(6)}
+#wall .links a:focus-visible{outline:2px solid #134f3d}

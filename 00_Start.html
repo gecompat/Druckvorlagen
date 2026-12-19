@@ -1,10 +1,10 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'"><title>GP • Satire auf Stoff</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#181d22;background:#f4f3ee;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45}main,header,.bar{max-width:1460px;margin:auto;padding:20px 4vw}header{display:flex;align-items:center;gap:26px;padding-top:34px;padding-bottom:24px}header img{width:80px}.bar select{max-width:min(100%,300px)}#ink{font-weight:bold;color:#125541}#add p{margin:12px 0;overflow-wrap:anywhere}#add button{margin-right:8px}.tag{line-height:1.55}.links .active{color:white;background:#135342}#status{font-size:14px}article{min-width:0;overflow-wrap:anywhere}figure{padding-bottom:3px}#wall .code{margin:12px 0}main{padding-bottom:60px}h1{font-size:clamp(28px,4vw,55px);letter-spacing:-.05em;line-height:1;margin:7px 0 11px}p{margin:5px 0}small,.tag{font:700 12px Consolas,monospace;letter-spacing:.07em;color:#196653}a{color:inherit;text-underline-offset:3px}nav{background:#fff;position:sticky;top:0;z-index:3;box-shadow:0 2px 6px #0001}.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:15px;padding-bottom:15px}select,button,input{font:inherit;border:1px solid #c1c6c2;border-radius:6px;padding:9px 13px;background:white;color:#18242a;min-width:0;max-width:100%}input{flex:1;min-width:180px}button{background:#135342;color:white;cursor:pointer}#wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:20px}article{display:flex;flex-direction:column;border:1px solid #deded7;border-radius:10px;background:white;padding:19px;break-inside:avoid}article h3{margin:8px 0;line-height:1.28;font-size:17px;font-weight:600;white-space:pre-line}article section{margin-top:auto}figure{display:flex;justify-content:center;align-items:center;gap:10px;margin:12px 0;min-height:235px}figure a{display:block;flex:1;min-width:0}figure img{height:232px;width:100%;object-fit:contain;display:block}figure a:hover img{transform:scale(1.035)}.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.links a{background:#e5f1eb;text-decoration:none;padding:6px 9px;border-radius:4px;font-size:13px;font-weight:600}.links a:hover{background:#c9e6d9}.code{margin:3px 0;font:12px Consolas,monospace;color:#646b6b;overflow-wrap:anywhere}#summary{display:flex;justify-content:space-between;margin:0 0 18px;font-size:14px;gap:18px}details{margin:0 0 25px;max-width:970px}summary{cursor:pointer;color:#125541;font-weight:600}dialog{border:none;border-radius:12px;width:min(960px,96vw);padding:22px}dialog::backdrop{background:#111b}dialog img{width:100%;height:68vh;object-fit:contain}dialog div{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.muted{color:#566059} @media(max-width:680px){nav{position:static}.bar>*{width:100%}header img{width:52px}header{gap:13px}#summary{display:block}#wall{grid-template-columns:1fr}}@media print{nav,details,.links{display:none}#wall{grid-template-columns:repeat(2,1fr)}}
-</style><link rel="stylesheet" href="shirt.css?v=8"></head>
+</style><link rel="stylesheet" href="shirt.css?v=9"></head>
 <body><header><img src="03_GP/GP_01E.svg" alt="GP"><div><small>GP &nbsp; / &nbsp; T-SHIRT &amp; SWEATSHIRT</small><h1>Satire auf Stoff</h1><p>141 Einzelmotive &nbsp;·&nbsp; 20 Serien mit 184 Motiven &nbsp;·&nbsp; 21 Monogramme</p></div></header>
 <nav><div class="bar"><select id="group" aria-label="Kollektion"><option value="all">Alle Motive</option><option value="top" selected>Auswahl · 21 Motive</option><option value="new">Neu · 66 Motive</option><option value="S20">S20 · Der Mitarbeiter zählt</option><option value="R1">Kritik an der Obrigkeit</option><option value="R2">Gesellschaftskritik</option><option value="R3">Schwurbler</option><option value="U">Eigene Vorlagen</option><option value="S">Alle Serien</option><option value="E">Einzelmotive</option><option value="G">GP-Monogramme</option></select>
-<select id="ink" aria-label="Druckfarbe"><option value="color">Farbe</option><option value="black">Schwarz-Weiß</option></select><select id="form" aria-label="Variante"><option value="A2">A2 · Grafik vorne</option><option value="B2">B2 · Grafik vorne und hinten</option><option value="A1">A1 · Typografie vorne</option><option value="B1">B1 · Typografie vorne und hinten</option><option value="C_">C · Ärmel</option></select>
+<select id="ink" aria-label="Druckfarbe"><option value="M">M · Monochrom</option><option value="F">F · Vollton</option><option value="C" selected>C · Vollfarbe</option><option value="D">D · Illustration</option></select><select id="form" aria-label="Variante"><option value="A2">A2 · Grafik vorne</option><option value="B2">B2 · Grafik vorne und hinten</option><option value="A1">A1 · Typografie vorne</option><option value="B1">B1 · Typografie vorne und hinten</option><option value="C_">C · Ärmel</option></select>
 <input type="search" id="search" placeholder="Spruch oder Nummer suchen …" aria-label="Alle Motive durchsuchen"><button id="reset">Alle anzeigen</button></div></nav>
 <main><div id="summary"><b id="count"></b><span>Bild für Großansicht wählen · SVG über die Variante herunterladen &nbsp;·&nbsp; <a href="00_Liesmich.txt">Druckhinweise</a> &nbsp;·&nbsp; <a href="00_Verzeichnis.csv">Verzeichnis</a></span></div>
 <details><summary>So findest du die passenden Druckdateien</summary>
@@ -19,7 +19,7 @@
 <feFuncR id="dye0" type="linear"/><feFuncG id="dye1" type="linear"/><feFuncB id="dye2" type="linear"/><feFuncA type="linear" slope="4" intercept="-2.5"/>
 </feComponentTransfer></filter></defs></svg>
 <div id="fitting"><div class="switch"><button id="onPaper" aria-pressed="true">Druckmotiv</button><button id="onShirt" aria-pressed="false">T-Shirt</button></div>
-<button id="compareButton">Budget 403 · Vier Varianten vergleichen</button><div id="palette" hidden><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="swatches"></div></div></div>
+<select id="surface" aria-label="Stoffhelligkeit"><option value="auto">Stoff · Automatisch</option><option value="light">Heller Stoff</option><option value="dark">Dunkler Stoff</option></select><button id="compareButton">Budget 403 · Vier Varianten vergleichen</button><div id="palette" hidden><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="swatches"></div></div></div>
 <dialog id="studio" aria-labelledby="studioTitle">
 <button id="exitStudio" aria-label="Vorschau schließen">×</button>
 <div class="room"><div class="imageStage"><div id="garmentView"></div></div><aside>
@@ -27,12 +27,12 @@
 <select id="placement" aria-label="Aufteilung"><option value="single">Komplettes Motiv vorne</option><option value="pair">Vorne und hinten aufgeteilt</option></select>
 <div id="sideChooser"></div>
 <p>Shirtfarbe · <strong class="fabricName"></strong></p><div id="studioColors" class="chips"></div>
-<label for="inkFor">Druckfarben</label> <select id="inkFor"><option value="">Automatisch</option></select><p id="inkNote" aria-live="polite"></p>
+<select id="studioEdition" aria-label="Gestaltung"></select> <label for="inkFor">Druckfarben</label> <select id="inkFor"><option value="">Automatisch</option></select><p id="inkNote" aria-live="polite"></p>
 <a id="studioDownload"></a><p class="muted">← → Seite · ↑ ↓ Aufteilung<br>Enter Motiv · Leertaste Shirtfarbe<br>Strg + Leertaste Druckfarben<br>Mit Umschalt jeweils zurück.</p>
 </aside></div></dialog>
 <dialog id="budgetCompare" aria-labelledby="compareTitle">
 <div><h2 id="compareTitle">BUDGET 403 FORBIDDEN</h2><button id="compareClose" aria-label="Vergleich schließen">×</button></div>
-<div class="compareTools"><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="compareColors"></div><button id="compareZoom" aria-pressed="false">Druck vergrößern</button></div>
+<select id="comparePage" aria-label="Druckseite"></select><div class="compareTools"><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="compareColors"></div><button id="compareZoom" aria-pressed="false">Druck vergrößern</button></div>
 
 <div class="printTools"><label for="printMode">Druckfassung</label>
 <select id="printMode"><option value="auto">Automatisch</option><option value="light">Heller Stoff</option><option value="dark">Dunkler Stoff</option></select>
@@ -40,7 +40,7 @@
 <p class="contrast" id="lowContrast" hidden>Die manuelle Auswahl kann den Kontrast verringern.</p>
 <p class="muted" id="compareHint"></p>
 <div class="editionStage"><button class="flip prev" id="prevBudget">‹</button><div id="editions"></div><button class="flip next" id="nextBudget">›</button></div>
-<p class="muted">Alle vier Vorderseiten im gleichen Maßstab. Die Vorschau simuliert die Stofffarbe. Die SVGs enthalten nur das Druckmotiv.</p>
+<p class="muted">Alle vier Fassungen im gleichen Maßstab. Die Vorschau simuliert die Stofffarbe. Die SVGs enthalten nur das Druckmotiv.</p>
 </dialog>
 <div id="wall"></div></main>
 <dialog id="zoom"><div><b id="label"></b><button id="close">Schließen</button></div><div class="imageStage"><img id="large" alt="Großansicht"></div><div><span class="code" id="file"></span><a id="open" download>SVG herunterladen</a></div></dialog>
@@ -50,6 +50,7 @@ const names={A1_Typo_Vorne:'A1 vorne',A2_Grafik_Vorne:'A2 vorne',B1_Typo_Vorne:'
 
 const ink=el('ink'),folder=el('folder'),statusEl=el('status'),cacheKey='gp-index-1:'+location.pathname
 const shipped=new Set(data.flatMap(t=>Object.values(t.files)).map(p=>p.toLowerCase()))
+for(const t of data)if(t.group!=='G')for(const [k,path] of Object.entries(t.files))if(!k.endsWith('_Farbe'))for(const suffix of ['','_Farbe','_Vollfarbe','_Illustration'])for(const tone of ['','_Dunkel'])shipped.add(path.slice(0,-4).toLowerCase()+suffix.toLowerCase()+tone.toLowerCase()+'.svg')
 const rubs=['','Obrigkeitskritik','Gesellschaftskritik','Schwurbler']
 for(let [k,v] of [...new Map(data.filter(t=>!['G','S20'].includes(t.group)).map(t=>[t.group,t.cat]))].sort((a,b)=>a[0][0]===b[0][0]?a[0].localeCompare(b[0]):a[0][0]=='S'?-1:1))filter.add(new Option(k+' · '+v,k))
 function node(n,txt='',cl=''){let e=document.createElement(n);e.textContent=txt;e.className=cl;return e}
@@ -86,27 +87,29 @@ function draw(){
  for(let t of items){
  if(!selected(t,g))continue
  if(!q.every(w=>(t.id+' '+t.id.replace('_',' ')+' '+t.cat+' '+t.text+' '+t.k+' '+(t.rub||'')).toLowerCase().includes(w)))continue
- let all=Object.entries(t.files),user=t.group.startsWith('U'),logo=t.group==='G',color=ink.value==='color'&&!logo
+ let all=Object.entries(t.files),user=t.group.startsWith('U'),logo=t.group==='G',color=ink.value!=='M'&&!logo
  let files=all.filter(([k])=>k.endsWith('_Farbe')===color)
  if(!files.length&&user)files=all
+ if(!user&&!logo)files=files.map(([k,path])=>[k,editionPath(path,ink.value,isDark())])
  if(user)files.sort(([a],[b])=>Number(a.includes('Hinten'))-Number(b.includes('Hinten')))
  let active=files.filter(([k])=>k.startsWith(f)||logo&&(g==='G'||f[0]==='A')||k.startsWith('SVG')&&f[0]==='A')
  if(!active.length&&user&&f==='A2')active=files.filter(([k])=>k.slice(0,2)===files[0][0].slice(0,2))
  if(!active.length)continue
  let card=node('article'),fig=node('figure'),links=node('div','','links'),section=node('section')
+ if(!user&&!logo&&isDark())fig.classList.add('darkPaper')
  card.append(node('span',t.id+'  /  '+t.cat,'tag'),node('h3',t.text))
- const label=k=>(names[k.replace(/_Farbe$/,'')]||'SVG')+(k.endsWith('_Farbe')?' · Farbe':'')
+ const label=k=>(names[k.replace(/_Farbe$/,'')]||'SVG')+(logo||user?'':' · '+editions[ink.value])
  if(!shirtMode)for(let [k,p] of active){
   let a=node('a'),im=node('img');a.href=url(p);im.alt=t.id+' '+label(k);im.loading='lazy'
-  im.onerror=()=>{im.alt='Datei fehlt. Bitte zuerst die Grundkollektion und dann das Update in denselben Ordner entpacken.'}
+  im.onerror=()=>{im.alt='Druckdatei fehlt: '+p}
   im.src=url(p);a.append(im);fig.append(a)
-  a.onclick=e=>{e.preventDefault();el('large').src=url(p);el('label').textContent=t.id+' · '+label(k);el('open').href=url(p);el('file').textContent=p;reveal(zoom,a,'figure a')}
+  a.onclick=e=>{e.preventDefault();el('large').classList.toggle('darkPaper',fig.classList.contains('darkPaper'));el('large').src=url(p);el('label').textContent=t.id+' · '+label(k);el('open').href=url(p);el('file').textContent=p;reveal(zoom,a,'figure a')}
  }
- for(let [k,p] of files){let a=node('a',names[k.replace(/_Farbe$/,'')]||'SVG',active.some(([x])=>x===k)?'active':'');a.title=label(k);a.href=url(p);a.download=p.split('/').pop();a.title=label(k)+' als SVG herunterladen';links.append(a)}
+ for(let [k,p] of files){let a=node('a',names[k.replace(/_Farbe$/,'')]||'SVG',active.some(([x])=>x===k)?'active':'');a.title=label(k);a.href=url(p);a.download=p.split('/').pop();if(!logo&&!user)a.dataset.master=p;a.title=label(k)+' als SVG herunterladen';links.append(a)}
  if(!shirtMode)section.append(fig);section.append(garment(t,files,active,links),node('div',t.dir,'code'),links);card.append(section)
- if(t.id==='S01_02'||t.id==='E046'){
+ if(!user&&!logo){
    const compare=node('button','Vier Varianten vergleichen','compareLink')
-   compare.onclick=openComparison;section.append(compare)
+   compare.onclick=()=>openComparison(t,active[0][0].replace(/_Farbe$/,''));section.append(compare)
  }
  wall.append(card);n++
  }
@@ -125,7 +128,7 @@ folder.onchange=()=>{
  try{localStorage.setItem(cacheKey,JSON.stringify(own.flatMap(t=>Object.values(t.files))))}catch{statusEl.textContent+=' In diesem Browser nur für diese Sitzung.'}
  filter.value='U';form.value='A2';search.value='';draw()
 }
-</script><script src="contrast.js?v=2"></script><script src="folds.js?v=2"></script><script src="shirt.js?v=7"></script><script src="loupe.js?v=2"></script><script>
+</script><script src="contrast.js?v=9"></script><script src="folds.js?v=2"></script><script src="shirt.js?v=9"></script><script src="loupe.js?v=2"></script><script>
 if(location.protocol!=='file:'){
  el('add').hidden=true
  filter.querySelector('option[value="U"]').remove()

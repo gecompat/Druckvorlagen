@@ -5,7 +5,7 @@ Gesamtkollektion vom 19. Dezember 2026
 
 KATALOG
 Die Startauswahl zeigt ein Beispiel jeder Serie und E022. Oben wechselst
-du zwischen Farbe und Schwarz-Weiß, wählst das Motiv oder suchst nach
+du zwischen vier Gestaltungen, wählst das Motiv oder suchst nach
 einem Begriff. Die Suche springt aus der Startauswahl in den Gesamtbestand.
 Ein Klick aufs Bild öffnet die Großansicht. Die Schaltflächen öffnen die
 SVGs der gewählten Farbversion. Bei GP-Zeichen gibt es nur Schwarz.
@@ -15,7 +15,7 @@ BESTAND
 01_Einzelmotive   141 Motive mit 89 zusätzlichen beidseitigen Fassungen
 02_Serien         184 Motive in 20 Serien, jeweils mit eigenem Ärmel
 03_GP              21 einzelne Monogramme
-Zusammen 325 Motive in zwei Farbversionen und 21 Zeichen, also 3.873 SVGs.
+Zusammen 325 Motive in acht Fassungen und 21 Zeichen, also 15.429 SVGs.
 
 NEUE SERIEN
 Kritik an der Obrigkeit           S11 Ihre Majestät lässt ausrichten
@@ -39,8 +39,16 @@ B1   Typografie, Vorderseite und Rücken
 B2   Grafik, Vorderseite und Rücken
 C    Optionaler Ärmel zu jeder Seriennummer
 Bei B bitte Vorder- und Rückseite derselben Kennung und Farbe verwenden.
-Dateien mit _Farbe vor .svg sind die mehrfarbigen Fassungen. Die schwarze
-Ausführung trägt keinen Farbzusatz. GP 09E mit © steht unten rechts bei A
+Für jede Druckposition gibt es vier Gestaltungen auf hellem und dunklem Stoff.
+
+- Monochrom ohne Farbzusatz verwendet eine Druckfarbe.
+- Vollton (_Farbe) verwendet bis zu vier getrennte Farben ohne Verläufe.
+- Vollfarbe (_Vollfarbe) enthält deckende Verläufe für den Digitaldruck.
+- Illustration (_Illustration) ergänzt weiche Schatten für Dokumente.
+
+_Dunkel vor der Dateiendung kennzeichnet die Fassung für dunkle Stoffe.
+Über „Vier Varianten vergleichen“ kannst du die Druckseite und die Shirtfarbe wechseln.
+ GP 09E mit © steht unten rechts bei A
 und auf dem Rücken bei B. GP 01E steht auf dem nummerierten Ärmel.
 
 EIGENE MOTIVE UND SERIEN ERGÄNZEN
@@ -73,8 +81,7 @@ EIGENE MOTIVE UND SERIEN ERGÄNZEN
 
 DRUCKHINWEISE
 Die mitgelieferten SVGs haben transparente Hintergründe, geschlossene
-Vektorpfade und in Pfade umgewandelte Schrift. Die Farbvarianten sind für
-helle Stoffe angelegt. Helle Freiflächen zeigen die Farbe des Textils.
+Vektorpfade und in Pfade umgewandelte Schrift. Helle Freiflächen zeigen die Farbe des Textils.
 Die angelegten Maße sind Vorschläge. Der Hauptdruck ist höchstens 285 mm
 breit und 357 mm hoch, der Ärmel 92 mm breit. Beim Skalieren die Proportionen
 beibehalten. Bitte vor der Produktion Mindeststrichstärke, Aussparungen,

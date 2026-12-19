@@ -12,9 +12,9 @@ Im Vergleich wählt die Shirtfarbe automatisch die Druckfassung für hellen oder
 
 Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein Klick auf das Shirt öffnet die Einzelansicht. Bei geteilten Motiven gehören Vorder- und Rückseite zusammen. Der Ärmel ist für Serien verfügbar. Die Vorschau zeigt eine ungefähre Platzierung. Der Download enthält die ausgewählte SVG ohne Shirt.
 
-**Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen Schwarz und Farbe. Die Galerie braucht keinen Server.
+**Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen den vier Gestaltungen. Die Galerie braucht keinen Server.
 
-**Auf GitHub** kannst du das [Verzeichnis aller 3.873 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
+**Auf GitHub** kannst du das [Verzeichnis aller 15.429 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
 
 - [Einzelmotive nach Thema](01_Einzelmotive/)
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
@@ -43,7 +43,17 @@ Die Webgalerie passt kontrastarme Schriftfarben und Konturen der Katalogmotive a
 | Typografie | A1 | B1 |
 | Illustration | A2 | B2 |
 
-Für B1 und B2 gehören Vorderseite und Rücken mit derselben Motivnummer und Farbversion zusammen. C kennzeichnet den passenden Ärmel. Mehrfarbige Dateien enden auf `_Farbe.svg`. Der transparente Hintergrund lässt die Stofffarbe durchscheinen.
+Für B1 und B2 gehören Vorderseite und Rücken mit derselben Motivnummer und Farbversion zusammen. C kennzeichnet den passenden Ärmel.  Der transparente Hintergrund lässt die Stofffarbe durchscheinen.
+
+Für jede Druckposition gibt es vier Gestaltungen auf hellem und dunklem Stoff.
+
+- Monochrom ohne Farbzusatz verwendet eine Druckfarbe.
+- Vollton (_Farbe) verwendet bis zu vier getrennte Farben ohne Verläufe.
+- Vollfarbe (_Vollfarbe) enthält deckende Verläufe für den Digitaldruck.
+- Illustration (_Illustration) ergänzt weiche Schatten für Dokumente.
+
+_Dunkel vor der Dateiendung kennzeichnet die Fassung für dunkle Stoffe.
+Über „Vier Varianten vergleichen“ kannst du die Druckseite und die Shirtfarbe wechseln.
 
 Die [Anleitung](00_Liesmich.txt) erklärt Druckmaße und den Import eigener Serien. Ein physischer Probedruck und eine Markenprüfung stehen noch aus.
 
