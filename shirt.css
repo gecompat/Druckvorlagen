@@ -68,3 +68,28 @@
  #editions a{font-size:12px}
  #budgetCompare h2{max-width:80%;font-size:17px}
 }
+
+.imageStage,.editionStage{position:relative}
+#studio .imageStage{display:grid;grid-template-columns:100%;background:#efefeb}
+#studio .imageStage .flip,#zoom .flip,.editionStage .flip{position:absolute;top:50%;transform:translateY(-50%);z-index:1;width:36px;height:44px;background:white;color:#135342;border:1px solid #13534255;font:32px/1 Arial;padding:0 0 4px;box-shadow:0 1px 5px #0001}
+.flip.prev{left:3px}.flip.next{right:3px}
+#budgetCompare .editionStage{display:block;padding:0 42px}
+#budgetCompare .printTools{justify-content:flex-start;gap:12px;margin:10px 0;font-size:14px}
+#printMode,#allEditions{font-size:14px;padding:6px 9px}
+#budgetCompare #compareHint{margin:8px 0 12px}
+#editions button.garment{border:0;border-radius:0;padding:0;background:transparent;cursor:zoom-in}
+#budgetCompare.single #editions{grid-template-columns:min(100%,55vh);justify-content:center}
+#budgetCompare.single button.garment{cursor:zoom-out}
+.garment .print{filter:url(#fold0)}
+.garment[data-side="Rücken"] .print{filter:url(#fold1)}
+.garment[data-side="Ärmel"] .print{filter:url(#fold2)}
+.logoPrint .print{filter:url(#fold3)}
+@media(max-width:800px){
+ #budgetCompare .editionStage{padding:0}
+ #budgetCompare .editionStage .flip{width:32px;height:36px}
+ #budgetCompare .printTools{gap:6px;font-size:12px}
+ #printMode,#allEditions{font-size:12px;padding:5px}
+ #budgetCompare .flip.prev{left:-8px}#budgetCompare .flip.next{right:-8px}
+ #budgetCompare:not(.single) #editions{row-gap:36px}
+}
+

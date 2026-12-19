@@ -4,6 +4,8 @@
 
 [BUDGET 403 FORBIDDEN auf 16 Shirtfarben vergleichen](https://gecompat.github.io/Druckvorlagen/00_Start.html#budget-403)
 
+Im Vergleich wählt die Shirtfarbe automatisch die Druckfassung für hellen oder dunklen Stoff. Du kannst diese Auswahl manuell ändern. Die Pfeile wechseln die Shirtfarbe, nach einem Klick auf ein Shirt die Variante. Der Download entspricht der gewählten Druckfassung. Die simulierten Falten und Schatten bleiben auf die Vorschau beschränkt.
+
 ## Ein Motiv finden
 
 **[Galerie online öffnen](https://gecompat.github.io/Druckvorlagen/)** · Suche nach einem Spruch oder einer Motivnummer. Klicke für die Großansicht auf das Bild oder zum Herunterladen auf die gewünschte Variante unter dem Motiv.
