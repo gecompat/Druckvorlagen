@@ -1,0 +1,45 @@
+[hidden]{display:none!important}
+#fitting,.sides,.chips,#palette,.switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#fitting{margin:0 0 18px;gap:15px}
+.switch,.sides{background:#e5e9e5;border-radius:8px;padding:4px;gap:3px;width:fit-content}
+.switch button,.sides button{border:0;background:transparent;color:#16372c;font-weight:600;padding:7px 13px;font-size:14px}
+.switch [aria-pressed=true],.sides [aria-pressed=true]{background:#135342;color:white}
+.sides{margin:auto;justify-content:center}
+.chips{justify-content:flex-start;gap:9px;padding:5px}
+.swatch{width:26px;height:26px;border-radius:50%;border:1px solid #0002;padding:0}
+.swatch[aria-pressed=true]{outline:2px solid #125541;outline-offset:2px}
+.swatch:focus-visible{outline:3px dashed #177cd2}
+#palette{font-size:14px}
+.contrast{font-size:13px;color:#76490b}
+.tryOn{display:block;width:100%;margin:12px auto;background:#f0f5f2;color:#135342;font-size:14px;font-weight:600;border-color:#cdded5}
+.tryOn:has(.garment){padding:0;background:#f1f1ee;border:0;cursor:zoom-in}
+.garment{display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden}
+.cloth{position:absolute;inset:0;background:url(shirts.png) 1.6% 50% / 300% 100% no-repeat;filter:url(#fabricDye)}
+.garment[data-side="Rücken"] .cloth{background-position:52% 50%}
+.garment[data-side="Ärmel"] .cloth{background-position:100% 50%}
+.garment .print{position:absolute;left:34%;top:21%;width:32%;height:43%;object-fit:contain;object-position:center top}
+.garment[data-side="Rücken"] .print{top:16%}
+.garment[data-side="Ärmel"] .print{width:13%;height:16%;left:50.5%;top:19%;object-position:center}
+.logoPrint .print{width:11%;height:10%;left:56%;top:25%}
+#studio{padding:0;width:min(1040px,96vw);background:white;color:#192721}
+#studio .room{display:grid;grid-template-columns:1.55fr 1fr;gap:0;align-items:stretch}
+#garmentView{background:#efefeb;display:grid;place-items:center;grid-template-columns:100%}
+#studio aside{padding:30px;align-self:center;min-width:0}
+#studio h2{font-size:clamp(18px,2vw,24px);line-height:1.22;margin:9px 0 21px;overflow-wrap:anywhere}
+#placement{width:100%;margin-bottom:12px}
+#studio .sides{margin:0}
+#studioColors{display:grid;grid-template-columns:repeat(8,1fr);margin:7px 0 12px}
+#studioDownload{display:block;padding:12px;background:#135342;color:white;text-decoration:none;text-align:center;border-radius:6px;margin-top:18px}
+#exitStudio{position:absolute;right:9px;top:9px;background:white;color:#173929;padding:0;width:34px;height:34px;font-size:22px;z-index:1}
+#studio p{font-size:14px;margin-top:14px}
+@media(max-width:850px){
+ #studio .room{grid-template-columns:1fr}
+ #studio aside{padding:15px}
+ #studio .garment{max-width:min(100%,43vh)}
+ #studio h2{margin:5px 0 10px;font-size:17px}
+ #studioColors{max-width:330px;gap:7px}
+ #studio .sides button{padding:7px 10px}
+ #studio p{margin-top:7px}
+ #fitting{gap:8px}
+}
+@media print{#fitting,.sides,.tryOn:not(:has(.garment)){display:none}}

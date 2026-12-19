@@ -6,6 +6,8 @@
 
 **[Galerie online öffnen](https://gecompat.github.io/Druckvorlagen/)** · Suche nach einem Spruch oder einer Motivnummer. Klicke für die Großansicht auf das Bild oder zum Herunterladen auf die gewünschte Variante unter dem Motiv.
 
+Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein Klick auf das Shirt öffnet die Einzelansicht. Bei geteilten Motiven gehören Vorder- und Rückseite zusammen. Der Ärmel ist für Serien verfügbar. Die Vorschau zeigt eine ungefähre Platzierung. Der Download enthält die ausgewählte SVG ohne Shirt.
+
 **Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen Schwarz und Farbe. Die Galerie braucht keinen Server.
 
 **Auf GitHub** kannst du das [Verzeichnis aller 3.873 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.

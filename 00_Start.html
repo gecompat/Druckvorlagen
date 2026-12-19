@@ -1,12 +1,12 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GP • Satire auf Stoff</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#181d22;background:#f4f3ee;font-family:'Segoe UI',Arial,sans-serif;line-height:1.45}main,header,.bar{max-width:1460px;margin:auto;padding:20px 4vw}header{display:flex;align-items:center;gap:26px;padding-top:34px;padding-bottom:24px}header img{width:80px}.bar select{max-width:min(100%,300px)}#ink{font-weight:bold;color:#125541}#add p{margin:12px 0;overflow-wrap:anywhere}#add button{margin-right:8px}.tag{line-height:1.55}.links .active{color:white;background:#135342}#status{font-size:14px}article{min-width:0;overflow-wrap:anywhere}figure{padding-bottom:3px}#wall .code{margin:12px 0}main{padding-bottom:60px}h1{font-size:clamp(28px,4vw,55px);letter-spacing:-.05em;line-height:1;margin:7px 0 11px}p{margin:5px 0}small,.tag{font:700 12px Consolas,monospace;letter-spacing:.07em;color:#196653}a{color:inherit;text-underline-offset:3px}nav{background:#fff;position:sticky;top:0;z-index:3;box-shadow:0 2px 6px #0001}.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:15px;padding-bottom:15px}select,button,input{font:inherit;border:1px solid #c1c6c2;border-radius:6px;padding:9px 13px;background:white;color:#18242a;min-width:0;max-width:100%}input{flex:1;min-width:180px}button{background:#135342;color:white;cursor:pointer}#wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:20px}article{display:flex;flex-direction:column;border:1px solid #deded7;border-radius:10px;background:white;padding:19px;break-inside:avoid}article h3{margin:8px 0;line-height:1.28;font-size:17px;font-weight:600;white-space:pre-line}article section{margin-top:auto}figure{display:flex;justify-content:center;align-items:center;gap:10px;margin:12px 0;min-height:235px}figure a{display:block;flex:1;min-width:0}figure img{height:232px;width:100%;object-fit:contain;display:block}figure a:hover img{transform:scale(1.035)}.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.links a{background:#e5f1eb;text-decoration:none;padding:6px 9px;border-radius:4px;font-size:13px;font-weight:600}.links a:hover{background:#c9e6d9}.code{margin:3px 0;font:12px Consolas,monospace;color:#646b6b;overflow-wrap:anywhere}#summary{display:flex;justify-content:space-between;margin:0 0 18px;font-size:14px;gap:18px}details{margin:0 0 25px;max-width:970px}summary{cursor:pointer;color:#125541;font-weight:600}dialog{border:none;border-radius:12px;width:min(960px,96vw);padding:22px}dialog::backdrop{background:#111b}dialog img{width:100%;height:68vh;object-fit:contain}dialog div{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.muted{color:#566059} @media(max-width:680px){nav{position:static}.bar>*{width:100%}header img{width:52px}header{gap:13px}#summary{display:block}#wall{grid-template-columns:1fr}}@media print{nav,details,.links{display:none}#wall{grid-template-columns:repeat(2,1fr)}}
-</style></head>
+</style><link rel="stylesheet" href="shirt.css"></head>
 <body><header><img src="03_GP/GP_01E.svg" alt="GP"><div><small>GP &nbsp; / &nbsp; T-SHIRT &amp; SWEATSHIRT</small><h1>Satire auf Stoff</h1><p>141 Einzelmotive &nbsp;·&nbsp; 20 Serien mit 184 Motiven &nbsp;·&nbsp; 21 Monogramme</p></div></header>
 <nav><div class="bar"><select id="group" aria-label="Kollektion"><option value="all">Alle Motive</option><option value="top" selected>Auswahl · 21 Motive</option><option value="new">Neu · 66 Motive</option><option value="S20">S20 · Der Mitarbeiter zählt</option><option value="R1">Kritik an der Obrigkeit</option><option value="R2">Gesellschaftskritik</option><option value="R3">Schwurbler</option><option value="U">Eigene Vorlagen</option><option value="S">Alle Serien</option><option value="E">Einzelmotive</option><option value="G">GP-Monogramme</option></select>
 <select id="ink" aria-label="Druckfarbe"><option value="color">Farbe</option><option value="black">Schwarz-Weiß</option></select><select id="form" aria-label="Variante"><option value="A2">A2 · Grafik vorne</option><option value="B2">B2 · Grafik vorne und hinten</option><option value="A1">A1 · Typografie vorne</option><option value="B1">B1 · Typografie vorne und hinten</option><option value="C_">C · Ärmel</option></select>
 <input type="search" id="search" placeholder="Spruch oder Nummer suchen …" aria-label="Alle Motive durchsuchen"><button id="reset">Alle anzeigen</button></div></nav>
-<main><div id="summary"><b id="count"></b><span>Bild vergrößern · Variante zum SVG-Download wählen &nbsp;·&nbsp; <a href="00_Liesmich.txt">Druckhinweise</a> &nbsp;·&nbsp; <a href="00_Verzeichnis.csv">Verzeichnis</a></span></div>
+<main><div id="summary"><b id="count"></b><span>Bild für Großansicht wählen · SVG über die Variante herunterladen &nbsp;·&nbsp; <a href="00_Liesmich.txt">Druckhinweise</a> &nbsp;·&nbsp; <a href="00_Verzeichnis.csv">Verzeichnis</a></span></div>
 <details><summary>So findest du die passenden Druckdateien</summary>
 <p>Öffne diese Seite nach dem vollständigen Entpacken. Die Suche erfasst alle Sprüche und Nummern, auch die Monogramme. Wähle eine Kategorie, um die Suche einzugrenzen. Der Variantenfilter zeigt nur Motive mit der gewünschten Aufteilung.</p>
 <p>A1 und A2 stehen jeweils für eine komplette Vorderseite. Bei B1 und B2 gehören zwei Dateien mit derselben Motivnummer zusammen. Der Ärmel C passt zu allen Varianten der betreffenden Seriennummer. Die Nummer zählt die Motive innerhalb der Serie.</p>
@@ -15,6 +15,21 @@
 <p>Einzelne SVGs erscheinen als eigene Motive. Für zusammengehörige Varianten verwende denselben Namen vor dem Kürzel, etwa <b>Pause_B2_Grafik_Vorne.svg</b> und <b>Pause_B2_Grafik_Hinten.svg</b>. Weitere Beispiele stehen in den Druckhinweisen.</p>
 <button id="choose">Kollektionsordner auswählen</button> <input type="file" id="folder" webkitdirectory multiple hidden> <span id="status" role="status"></span></details>
 <noscript>Für die Suche ist JavaScript erforderlich. Das CSV-Verzeichnis und alle Druckdateien lassen sich auch direkt öffnen.</noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="fabricDye" color-interpolation-filters="sRGB"><feComponentTransfer>
+<feFuncR id="dye0" type="linear"/><feFuncG id="dye1" type="linear"/><feFuncB id="dye2" type="linear"/><feFuncA type="linear" slope="4" intercept="-2.5"/>
+</feComponentTransfer></filter></defs></svg>
+<div id="fitting"><div class="switch"><button id="onPaper" aria-pressed="true">Druckmotiv</button><button id="onShirt" aria-pressed="false">T-Shirt</button></div>
+<div id="palette" hidden><b>Shirtfarbe · <span class="fabricName"></span></b><div class="chips" id="swatches"></div><span class="contrast" hidden>Auf dunklem Stoff können Details verschwinden.</span></div></div>
+<dialog id="studio" aria-labelledby="studioTitle">
+<button id="exitStudio" aria-label="Vorschau schließen">×</button>
+<div class="room"><div id="garmentView"></div><aside>
+<span class="tag" id="studioId"></span><h2 id="studioTitle"></h2>
+<select id="placement" aria-label="Aufteilung"><option value="single">Komplettes Motiv vorne</option><option value="pair">Vorne und hinten aufgeteilt</option></select>
+<div id="sideChooser"></div>
+<p>Shirtfarbe · <strong class="fabricName"></strong></p><div id="studioColors" class="chips"></div>
+<p class="contrast" hidden>Auf dunklem Stoff können Details verschwinden. Die Druckfarben bleiben unverändert.</p>
+<a id="studioDownload"></a><p class="muted">Größe, Position und Stofffarbe sind Näherungen. Der Download enthält nur die Druckgrafik.</p>
+</aside></div></dialog>
 <div id="wall"></div></main>
 <dialog id="zoom"><div><b id="label"></b><button id="close">Schließen</button></div><img id="large" alt="Großansicht"><div><span class="code" id="file"></span><a id="open" download>SVG herunterladen</a></div></dialog>
 <script>
@@ -69,14 +84,14 @@ function draw(){
  let card=node('article'),fig=node('figure'),links=node('div','','links'),section=node('section')
  card.append(node('span',t.id+'  /  '+t.cat,'tag'),node('h3',t.text))
  const label=k=>(names[k.replace(/_Farbe$/,'')]||'SVG')+(k.endsWith('_Farbe')?' · Farbe':'')
- for(let [k,p] of active){
+ if(!shirtMode)for(let [k,p] of active){
   let a=node('a'),im=node('img');a.href=url(p);im.alt=t.id+' '+label(k);im.loading='lazy'
   im.onerror=()=>{im.alt='Datei fehlt. Bitte zuerst die Grundkollektion und dann das Update in denselben Ordner entpacken.'}
   im.src=url(p);a.append(im);fig.append(a)
   a.onclick=e=>{e.preventDefault();el('large').src=url(p);el('label').textContent=t.id+' · '+label(k);el('open').href=url(p);el('file').textContent=p;zoom.showModal()}
  }
  for(let [k,p] of files){let a=node('a',names[k.replace(/_Farbe$/,'')]||'SVG',active.some(([x])=>x===k)?'active':'');a.title=label(k);a.href=url(p);a.download=p.split('/').pop();a.title=label(k)+' als SVG herunterladen';links.append(a)}
- section.append(fig,node('div',t.dir,'code'),links);card.append(section);wall.append(card);n++
+ if(!shirtMode)section.append(fig);section.append(garment(t,files,active,links),node('div',t.dir,'code'),links);card.append(section);wall.append(card);n++
  }
  el('count').textContent=n+' Treffer'+(n?'':g[0]==='U'?' · Eigene Vorlagen einlesen oder Filter ändern':' · Andere Variante wählen')
 }
@@ -93,6 +108,7 @@ folder.onchange=()=>{
  try{localStorage.setItem(cacheKey,JSON.stringify(own.flatMap(t=>Object.values(t.files))))}catch{statusEl.textContent+=' In diesem Browser nur für diese Sitzung.'}
  filter.value='U';form.value='A2';search.value='';draw()
 }
+</script><script src="shirt.js"></script><script>
 if(location.protocol!=='file:'){
  el('add').hidden=true
  filter.querySelector('option[value="U"]').remove()
