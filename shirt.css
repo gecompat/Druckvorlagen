@@ -93,3 +93,7 @@
  #budgetCompare:not(.single) #editions{row-gap:36px}
 }
 
+#studio label,#studio #inkNote{font-size:13px}
+#studio #inkFor{font-size:14px;padding:5px 7px}
+#studio #inkNote{margin:5px 0;color:#135342}
+#studioDownload:not([href]){opacity:.55;cursor:progress}

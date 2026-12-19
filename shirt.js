@@ -18,7 +18,9 @@ function tint(name){
   })
   document.querySelectorAll('.swatch').forEach(b=>b.setAttribute('aria-pressed',b.title===name))
   document.querySelectorAll('.fabricName').forEach(b=>b.textContent=name)
-  document.querySelectorAll('.contrast:not(#lowContrast)').forEach(b=>b.hidden=rgb[0]*.3+rgb[1]*.6+rgb[2]*.1>135)
+  for(const img of visiblePrints)adaptPreview(img)
+  if(studio.open)inkFor.onchange()
+
 }
 function colors(container){
   for(const [name,value] of Object.entries(fabrics)){
@@ -55,13 +57,18 @@ function garment(t,files,active,links){
     side=s;preferredSide=s
     if(s==='Rücken')split=true
     refresh()
-    if(studio.open)renderStudio()
+    if(studio.open){renderStudio();el('exitStudio').focus({preventScroll:true})}
   }
   function preview(){
     const frame=node('span','','garment'), cloth=node('span','','cloth'),print=node('img','','print')
     frame.dataset.side=side
     print.alt=t.id+' · '+side;print.loading='lazy'
-    print.src=url((views()[side]||active[0])[1])
+    const path=(views()[side]||active[0])[1]
+    print.src=url(path)
+    if(location.protocol!=='file:'&&shipped.has(path.toLowerCase())){
+      print.dataset.print=path
+      watchPrints.observe(print)
+    }
     if(t.group==='G')frame.classList.add('logoPrint')
     frame.append(cloth,print)
     return frame
@@ -78,14 +85,27 @@ function garment(t,files,active,links){
     return row
   }
   function renderStudio(){
+    const available=Object.keys(views()).filter(key=>views()[key])
+    studio.stepSide=dir=>{
+      if(available.length>1)select(available[(available.indexOf(side)+dir+available.length)%available.length])
+    }
+    studio.switchPlacement=()=>{
+      if(single&&front){split=!split;select('Vorne')}
+    }
+    studio.querySelectorAll('.flip').forEach(b=>b.hidden=available.length<2)
+    el('inkNote').textContent='Originalfarben'
+
     const [key,path]=views()[side]||active[0]
-    el('garmentView').replaceChildren(preview())
+    const current=preview()
+    el('garmentView').replaceChildren(current)
+    inkFor.disabled=!current.querySelector('img').dataset.print
     el('sideChooser').replaceChildren(tabs())
     el('studioTitle').textContent=t.text
     el('studioId').textContent=t.id+' / '+t.cat
     el('studioDownload').href=url(path)
     el('studioDownload').download=path.split('/').pop()
     el('studioDownload').textContent=(names[key.replace(/_Farbe$/,'')]||'Motiv')+' · SVG herunterladen'
+    adaptPreview(current.querySelector('img'))
     const options=el('placement')
     options.hidden=!(single&&front)
     options.value=split?'pair':'single'
@@ -95,11 +115,25 @@ function garment(t,files,active,links){
   function refresh(){
     const show=node('button',shirtMode?'':'Auf dem Shirt ansehen','tryOn')
     show.setAttribute('aria-label','Auf dem Shirt ansehen · '+t.id)
-    show.onclick=()=>{renderStudio();reveal(studio,show,'.tryOn')}
+    if(studio.open&&studio.sourceButton?.parentElement===wrap)studio.sourceButton=show
+    show.onclick=()=>{
+      if(studio.open){
+        if(single&&front)split=el('placement').value==='pair'
+        side=views()[preferredSide]?preferredSide:sideOf(active[0][0])
+        if(side==='Rücken')split=true
+      }
+      renderStudio();reveal(studio,show,'.tryOn')
+      if(!studio.contains(document.activeElement))el('exitStudio').focus({preventScroll:true})
+    }
     wrap.replaceChildren(show)
     if(shirtMode){
       const path=(views()[side]||active[0])[1]
-      for(const a of links.children)a.classList.toggle('active',a.getAttribute('href')===url(path))
+      for(const a of links.children){
+        a.dataset.orig=a.dataset.orig||a.getAttribute('href')
+        a.href=a.dataset.orig
+        a.download=decodeURIComponent(a.dataset.orig.split('/').pop())
+        a.classList.toggle('active',a.dataset.orig===url(path))
+      }
       show.append(preview())
       wrap.append(tabs())
     }
@@ -162,6 +196,32 @@ function openComparison(){
   if(!comparison.open)comparison.showModal()
   comparison.scrollTop=0
 }
+const inkFor=el('inkFor')
+for(const name of Object.keys(fabrics))inkFor.add(new Option('Für '+name,name))
+inkFor.onchange=()=>{
+  const img=el('garmentView').querySelector('img')
+  if(img)adaptPreview(img)
+}
+function stepColor(e){
+  if(e.altKey||e.metaKey||e.isComposing||e.key!==' ')return
+  e.preventDefault()
+  if(e.repeat)return
+  const delta=e.shiftKey?-1:1
+  if(e.ctrlKey){
+    if(e.currentTarget===studio)return nextPrint(delta)
+    const select=mode
+    if(select.disabled)return
+    const alternate=darkFabrics.has(fabric)?'light':'dark'
+    select.value=select.value===alternate?'auto':alternate
+    select.onchange()
+  }else{
+    const names=Object.keys(fabrics)
+    tint(names[(names.indexOf(fabric)+delta+names.length)%names.length])
+  }
+}
+studio.addEventListener('keydown',stepColor)
+comparison.addEventListener('keydown',stepColor)
+
 mode.onchange=updatePrints
 el('prevBudget').onclick=()=>stepBudget(-1)
 el('nextBudget').onclick=()=>stepBudget(1)
@@ -182,11 +242,23 @@ function browse(dialog,selector,step){
   buttons[(i+step+buttons.length)%buttons.length].click()
 }
 for(const [dialog,selector] of [[studio,'.tryOn'],[zoom,'figure a']]){
-  const step=d=>browse(dialog,selector,d)
-  arrowKeys(dialog,step)
+  const step=d=>dialog===studio?studio.stepSide(d):browse(dialog,selector,d)
+  if(dialog===studio){
+    dialog.addEventListener('keydown',e=>{
+      if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return
+      if(e.key==='Enter'){
+        e.preventDefault()
+        if(!e.repeat)browse(studio,'.tryOn',e.shiftKey?-1:1)
+      }else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){
+        e.preventDefault()
+        if(e.key==='ArrowLeft'||e.key==='ArrowRight')step(e.key==='ArrowLeft'?-1:1)
+        else studio.switchPlacement()
+      }
+    })
+  }else arrowKeys(dialog,step)
   for(const d of [-1,1]){
     const b=node('button',d<0?'‹':'›','flip '+(d<0?'prev':'next'))
-    b.title=b.ariaLabel=d<0?'Vorheriges Bild':'Nächstes Bild'
+    b.title=b.ariaLabel=dialog===studio?(d<0?'Vorherige Seite':'Nächste Seite'):(d<0?'Vorheriges Bild':'Nächstes Bild')
     b.onclick=()=>step(d)
     dialog.querySelector('.imageStage').append(b)
   }
@@ -194,7 +266,7 @@ for(const [dialog,selector] of [[studio,'.tryOn'],[zoom,'figure a']]){
 function reveal(dialog,source,selector){
   dialog.sourceButton=source
   const onlyOne=wall.querySelectorAll(selector).length<2
-  dialog.querySelectorAll('.flip').forEach(b=>b.hidden=onlyOne)
+  if(dialog!==studio)dialog.querySelectorAll('.flip').forEach(b=>b.hidden=onlyOne)
   if(!dialog.open)dialog.showModal()
 }
 

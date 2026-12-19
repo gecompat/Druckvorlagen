@@ -20,6 +20,20 @@ Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein K
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
 - [GP-Monogramme](03_GP/)
 
+## Tastatur in der Shirt-Einzelansicht
+
+| Taste | Funktion |
+| --- | --- |
+| ← und → oder Pfeile im Bild | Vorderseite, Rücken und Ärmel durchgehen |
+| ↑ und ↓ | Zwischen komplettem Frontdruck und geteilter Fassung wechseln |
+| Eingabe | Nächstes Motiv der Trefferliste |
+| Leertaste | Nächste Shirtfarbe |
+| Strg + Leertaste | Nächste abweichende Druckfarbfassung bei gleicher Shirtfarbe |
+
+Mit Umschalt kehren Eingabe und beide Leertasten-Kürzel die Richtung um. Fehlende Seiten werden übersprungen.
+
+Die Webgalerie passt kontrastarme Schriftfarben und Konturen der Katalogmotive an. In der Einzelansicht kannst du unter „Druckfarben“ eine Farbfassung festhalten oder zur Automatik zurückkehren. Der Download in dieser Ansicht enthält die gewählte Fassung. Bei direkt über file:// geöffneten Dateien und eigenen Importen bleiben die Originalfarben erhalten. Prüfe feine Konturen vor dem Druck.
+
 ## Druckdateien auswählen
 
 | Gestaltung | Vorderseite | Vorderseite und Rücken |
