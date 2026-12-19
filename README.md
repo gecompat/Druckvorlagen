@@ -1,6 +1,6 @@
 # GP · Satire auf Stoff
 
-330 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 141 Einzelmotive, 189 Motive in 21 Serien und 21 GP-Monogramme.
+340 Motive für T-Shirts und Sweatshirts über Führung, Strategie, Politik und Gesellschaft. Die Sammlung umfasst 141 Einzelmotive, 199 Motive in 23 Serien und 21 GP-Monogramme.
 
 [Serie 21 · Nicht zur Abstimmung – TOP 1 / TOP 2 vergleichen](https://gecompat.github.io/Druckvorlagen/00_Start.html#vergleich-S21_01)
 
@@ -10,13 +10,17 @@ Im Vergleich wählt die Shirtfarbe automatisch die Druckfassung für hellen oder
 
 ## Ein Motiv finden
 
+Ein Klick auf die Rubrik einer Kachel öffnet die ganze Serie oder Kategorie. Die Themenlinks darunter führen auch zu verwandten Motiven anderer Serien. [Büro & Arbeit](https://gecompat.github.io/Druckvorlagen/00_Start.html?thema=buero) umfasst zum Beispiel Führung, Gehalt und Arbeitszeit. Mehrere Wörter grenzen die Suche ein, etwa [Büro Meeting](https://gecompat.github.io/Druckvorlagen/00_Start.html?rubrik=all&q=B%C3%BCro+Meeting). Die [Themenliste](00_Themen.csv) ergänzt die Suchbegriffe im Verzeichnis.
+
+Neu sind [S22 · Wissenschaft und Fakten](https://gecompat.github.io/Druckvorlagen/00_Start.html?rubrik=S22) und [S23 · Bildung und KI](https://gecompat.github.io/Druckvorlagen/00_Start.html?rubrik=S23).
+
 **[Galerie online öffnen](https://gecompat.github.io/Druckvorlagen/)** · Suche nach einem Spruch oder einer Motivnummer. Klicke für die Großansicht auf das Bild oder zum Herunterladen auf die gewünschte Variante unter dem Motiv.
 
 Wähle **T-Shirt**, um alle Treffer auf einer von 16 Stofffarben zu sehen. Ein Klick auf das Shirt öffnet die Einzelansicht. Bei geteilten Motiven gehören Vorder- und Rückseite zusammen. Der Ärmel ist für Serien verfügbar. Die Vorschau zeigt eine ungefähre Platzierung. Der Download enthält die ausgewählte SVG ohne Shirt.
 
 **Lokal** öffnest du nach dem Klonen oder Entpacken [00_Start.html](00_Start.html). Suche nach einem Spruch, filtere nach Serie und wechsle zwischen den vier Gestaltungen. Die Galerie braucht keinen Server.
 
-**Auf GitHub** kannst du das [Verzeichnis aller 15.709 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
+**Auf GitHub** kannst du das [Verzeichnis aller 16.269 SVG-Dateien](00_Verzeichnis.csv) durchsuchen oder die Ordner öffnen.
 
 - [Einzelmotive nach Thema](01_Einzelmotive/)
 - [Serien mit nummerierten Ärmelaufdrucken](02_Serien/)
