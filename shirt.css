@@ -19,7 +19,7 @@
 .garment[data-side="Ärmel"] .cloth{background-position:100% 50%}
 .garment .print{position:absolute;left:34%;top:21%;width:32%;height:43%;object-fit:contain;object-position:center top}
 .garment[data-side="Rücken"] .print{top:16%}
-.garment[data-side="Ärmel"] .print{width:13%;height:16%;left:50.5%;top:19%;object-position:center}
+.garment[data-side="Ärmel"] .print{width:13%;height:16%;left:50.5%;top:25.8%;object-position:center}
 .logoPrint .print{width:11%;height:10%;left:56%;top:25%}
 #studio{padding:0;width:min(1040px,96vw);background:white;color:#192721}
 #studio .room{display:grid;grid-template-columns:1.55fr 1fr;gap:0;align-items:stretch}
@@ -97,3 +97,8 @@
 #studio #inkFor{font-size:14px;padding:5px 7px}
 #studio #inkNote{margin:5px 0;color:#135342}
 #studioDownload:not([href]){opacity:.55;cursor:progress}
+.loupe{position:fixed;left:0;top:0;width:min(265px,42vw,42vh);aspect-ratio:1;border-radius:50%;overflow:hidden;pointer-events:none;z-index:9999;background:white;box-shadow:0 0 0 3px white,0 0 0 4px #16372c77,0 5px 25px #0004;contain:strict}
+.loupe.onShirt{background:#efefeb}
+.loupe>img,.loupe>.garment{position:absolute;top:0;left:0;max-width:none!important;max-height:none!important;margin:0}
+@media(hover:hover) and (pointer:fine){.garment,#large,#wall figure img{cursor:crosshair}}
+@media print{.loupe{display:none}}

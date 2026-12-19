@@ -283,7 +283,7 @@ foldMaps.forEach((map,i)=>{
   el('fabricDye').parentElement.insertAdjacentHTML('beforeend',`
     <filter id="fold${i}" primitiveUnits="objectBoundingBox" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
       <feImage href="data:image/png;base64,${map}" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="fabric"/>
-      <feDisplacementMap in="SourceGraphic" in2="fabric" xChannelSelector="R" yChannelSelector="G" scale=".038" result="warped"/>
+      <feDisplacementMap in="SourceGraphic" in2="fabric" xChannelSelector="R" yChannelSelector="G" scale="${i===2 ? .18 : .038}" result="warped"/>
       <feColorMatrix in="fabric" type="matrix" values="0 0 1 0 0  0 0 1 0 0  0 0 1 0 0  0 0 0 0 1" result="light"/>
       <feComposite in="warped" in2="light" operator="arithmetic" k1="1"/>
     </filter>`)
