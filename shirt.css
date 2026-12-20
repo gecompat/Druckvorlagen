@@ -44,7 +44,7 @@
 }
 @media print{#fitting,.sides,.tryOn:not(:has(.garment)){display:none}}
 
-#compareButton,.compareLink{background:white;color:#135342;border-color:#135342;font-weight:600;font-size:14px}
+.compareLink{background:white;color:#135342;border-color:#135342;font-weight:600;font-size:14px}
 .compareLink{width:100%;margin-top:10px}
 #budgetCompare{width:min(1550px,97vw);padding:clamp(12px,2vw,30px)}
 #budgetCompare h2{margin:0;line-height:1.15;font-size:clamp(20px,2.4vw,32px)}

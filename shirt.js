@@ -306,7 +306,6 @@ function reveal(dialog,source,selector){
   if(!dialog.open)dialog.showModal()
 }
 
-el('compareButton').onclick=()=>openComparison()
 el('compareClose').onclick=()=>comparison.close()
 el('compareZoom').onclick=()=>{
   const detail=comparison.classList.toggle('detail')
