@@ -73,6 +73,6 @@ Die [Anleitung](00_Liesmich.txt) erklärt Druckmaße und den Import eigener Seri
 
 ## Teams-Hintergründe
 
-Öffne in der Galerie „Teams-Hintergrund“ und wähle einen der 21 Räume. „Zufall“ füllt nur leere Plätze mit verschiedenen Motiven. Mit „Sitzprobe“ blendest du zur Kontrolle eine Silhouette ein. Sie bleibt beim Export ausgeblendet. Klicke auf einen Rahmen oder das Poster und suche nach Motivnummer, Spruch oder Thema. Die Größe lässt sich für jeden Platz einzeln einstellen. „PNG herunterladen“ speichert die Vorschau ohne Bedienelemente in 1920 × 1080 Pixeln.
+Öffne in der Galerie „Teams-Hintergrund“ und wähle einen der 21 Räume. „Zufall“ füllt leere Plätze und mischt Beispielmotive sowie zufällig gesetzte Motive bei jedem Klick neu. Manuell ausgewählte Motive bleiben stehen. Mit „Sitzprobe“ blendest du zur Kontrolle eine Silhouette ein. Sie bleibt beim Export ausgeblendet. Klicke auf einen Rahmen oder das Poster und suche nach Motivnummer, Spruch oder Thema. Die Größe lässt sich für jeden Platz einzeln einstellen. „PNG herunterladen“ speichert die Vorschau ohne Bedienelemente in 1920 × 1080 Pixeln.
 
 Für die lokale Nutzung behalte den Ordner teams neben 00_Start.html. Der Export funktioniert in aktuellen Browsern ohne externe Dienste.

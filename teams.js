@@ -3,7 +3,7 @@
   const editor = document.getElementById('teamsEditor')
   const canvas = ui('Stage').querySelector('canvas')
   const motifs = new Map(data.map(t=>[t.id,t]))
-  const slot = (name,id,x,y,w,h) => ({name,id,x,y,w,h,size:100})
+  const slot = (name,id,x,y,w,h) => ({name,id,x,y,w,h,size:100,manual:false})
   const rooms = {
     modern: [slot('Links','S25_19',412,180,216,304),slot('Rechts','S26_36',1079,180,216,304)],
     technik: [slot('A2-Poster','E144',1179,106,355,480)],
@@ -224,10 +224,12 @@
     ui('Label').textContent=room==='modern'?(active?'Rechter Rahmen':'Linker Rahmen'):current().name
     ui('Swap').hidden=rooms[room].length!==2
     const free=rooms[room].filter(s=>!s.id).length
-    ui('Random').disabled=!free
+    const available=rooms[room].filter(s=>!s.manual).length
+    ui('Random').disabled=!available
+    ui('Random').textContent=free===rooms[room].length?'Zufall · freie Plätze füllen':'Zufall · neu mischen'
     ui('Empty').hidden=rooms[room].length===1
     ui('Empty').disabled=free===rooms[room].length
-    ui('Hint').textContent=free ? free+' von '+rooms[room].length+' frei' : 'Für Zufall zuerst einen Platz leeren.'
+    ui('Hint').textContent=available ? 'Manuell gewählte Motive bleiben stehen.' : 'Alle Motive manuell gewählt. Zum Mischen einen Platz leeren.'
     ui('Size').value=current().size
     ui('Size').disabled=ui('Clear').disabled=!current().id
     ui('Percent').textContent=current().size+' %'
@@ -267,6 +269,7 @@
     const button=e.target.closest('button[data-id]')
     if(!button)return
     current().id=button.dataset.id
+    current().manual=true
     update();render()
     if(matchMedia('(max-width:850px)').matches)editor.scrollTop=0
   }
@@ -279,18 +282,19 @@
   ui('Swap').onclick=()=>{
     const [left,right]=rooms[room]
     ;[left.id,right.id]=[right.id,left.id]
+    ;[left.manual,right.manual]=[right.manual,left.manual]
     ;[left.size,right.size]=[right.size,left.size]
     update();render()
   }
   ui('Empty').onclick=()=>{
-    for(const s of rooms[room]){s.id='';s.size=100}
+    for(const s of rooms[room]){s.id='';s.manual=false;s.size=100}
     update();render()
   }
   ui('Random').onclick=()=>{
     const slots=rooms[room]
     const used=new Set(slots.map(s=>s.id))
     const pool=data.filter(t=>t.group!=='G'&&!used.has(t.id))
-    for(const s of slots.filter(s=>!s.id).sort((a,b)=>a.w-b.w)){
+    for(const s of slots.filter(s=>!s.manual).sort((a,b)=>a.w-b.w)){
       const short=s.w<=200?pool.filter(t=>t.text.length<=55):[]
       const candidates=short.length?short:pool
       const choice=candidates[Math.floor(Math.random()*candidates.length)]
@@ -299,7 +303,7 @@
     }
     update();render()
   }
-  ui('Clear').onclick=()=>{current().id='';current().size=100;update();render()}
+  ui('Clear').onclick=()=>{current().id='';current().manual=false;current().size=100;update();render()}
   ui('Save').onclick=()=>{
     const ids=rooms[room].map(s=>s.id||'leer').join('-')
     const name='Teams-'+room+'-'+ids+'.png'
