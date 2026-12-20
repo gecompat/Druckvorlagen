@@ -22,7 +22,10 @@
     bastler:[slot('Wandrahmen','S10_08',1339,105,279,403)],
     glas:[slot('Rahmen am Pfeiler','S08_04',184,155,309,524)],
     redaktion:[slot('Flipchart','S25_19',1244,164,304,457)],
-    cowork:[slot('Pinnwand','S26_34',1200,193,371,506)]
+    cowork:[slot('Pinnwand','S26_34',1200,193,371,506)],
+    atelier:[slot('Links','',74,105,229,310),slot('Rechts','',1371,105,230,310)],
+    projekt:[slot('Kork links','',80,263,152,211),slot('Kork Mitte','',296,263,151,211),slot('Kork rechts','',1396,222,223,308)],
+    vinyl:[slot('Links oben','',259,64,195,199),slot('Rechts oben','',1220,64,195,199),slot('Links unten','',259,314,195,200),slot('Rechts unten','',1220,314,195,200)]
   }
   let room='modern', active=0, revision=0
   const current = () => rooms[room][active]
@@ -219,7 +222,12 @@
       ui('Slots').append(tab)
     })
     ui('Label').textContent=room==='modern'?(active?'Rechter Rahmen':'Linker Rahmen'):current().name
-    ui('Swap').hidden=room!=='modern'
+    ui('Swap').hidden=rooms[room].length!==2
+    const free=rooms[room].filter(s=>!s.id).length
+    ui('Random').disabled=!free
+    ui('Empty').hidden=rooms[room].length===1
+    ui('Empty').disabled=free===rooms[room].length
+    ui('Hint').textContent=free ? free+' von '+rooms[room].length+' frei' : 'Für Zufall zuerst einen Platz leeren.'
     ui('Size').value=current().size
     ui('Size').disabled=ui('Clear').disabled=!current().id
     ui('Percent').textContent=current().size+' %'
@@ -228,7 +236,7 @@
   function list(){
     const group=ui('Group').value
     const terms=foldQuery(ui('Search').value.trim()).split(/[\s,+&]+/).filter(Boolean)
-    const result=data.filter(t=>(!group||group===t.group)&&terms.every(w=>matchesWord(t,w)))
+    const result=data.filter(t=>(!group||group===t.group||t.alsoIn?.includes(group))&&terms.every(w=>matchesWord(t,w)))
     const fragment=document.createDocumentFragment()
     for(const t of result){
       const btn=node('button'), img=new Image(), label=node('span')
@@ -269,9 +277,26 @@
     render()
   }
   ui('Swap').onclick=()=>{
-    const [left,right]=rooms.modern
+    const [left,right]=rooms[room]
     ;[left.id,right.id]=[right.id,left.id]
     ;[left.size,right.size]=[right.size,left.size]
+    update();render()
+  }
+  ui('Empty').onclick=()=>{
+    for(const s of rooms[room]){s.id='';s.size=100}
+    update();render()
+  }
+  ui('Random').onclick=()=>{
+    const slots=rooms[room]
+    const used=new Set(slots.map(s=>s.id))
+    const pool=data.filter(t=>t.group!=='G'&&!used.has(t.id))
+    for(const s of slots.filter(s=>!s.id).sort((a,b)=>a.w-b.w)){
+      const short=s.w<=200?pool.filter(t=>t.text.length<=55):[]
+      const candidates=short.length?short:pool
+      const choice=candidates[Math.floor(Math.random()*candidates.length)]
+      s.id=choice.id
+      pool.splice(pool.indexOf(choice),1)
+    }
     update();render()
   }
   ui('Clear').onclick=()=>{current().id='';current().size=100;update();render()}

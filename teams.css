@@ -64,3 +64,11 @@
 #teamsEditor .teSettings label.seat{flex:0 0 auto;cursor:pointer}
 #teSeat{flex:none;min-width:0;width:17px;height:17px;margin:0}
 @media(max-width:850px){#teRooms button{padding:6px 8px;font-size:13px}}
+#teamsEditor .teRandomBar{justify-content:flex-start;font-size:13px}
+#teRandom{background:#135342;color:white;font-weight:600}
+#teEmpty{color:#154b39;background:white}
+#teHint{color:#51655c}
+#teamsEditor #teSlots:has(button:nth-child(3)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#teamsEditor #teSlots:has(button:nth-child(3)):not(:has(button:nth-child(4))) button:last-child{grid-column:1/-1}
+#teamsEditor #teSlots:has(button:nth-child(3)) button{padding:5px 9px}
+@media(min-width:851px){#teamsEditor #teChoices{flex:1 1 0;max-height:68vh}#teamsEditor .tePicker{position:sticky;top:0;align-self:start;height:min(83vh,830px)}}
